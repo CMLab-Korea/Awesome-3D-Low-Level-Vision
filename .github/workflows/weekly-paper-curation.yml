@@ -1,0 +1,107 @@
+name: Weekly paper curation
+
+on:
+  schedule:
+    # 01:00 UTC on Friday is 10:00 on Friday in Asia/Seoul.
+    - cron: '0 1 * * 5'
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-paper-curation
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  curate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      BASE: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Load pending paper changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          PAPERS="$RUNNER_TEMP/weekly-papers"
+          echo "PAPERS=$PAPERS" >> "$GITHUB_ENV"
+          existing=$(gh api --method GET "repos/$GITHUB_REPOSITORY/pulls" \
+            -f state=open -f base="$BASE" -f per_page=100 --paginate \
+            --jq '.[] | select(.head.repo.full_name == .base.repo.full_name and (.head.ref | startswith("automation/weekly-papers-"))) | .head.ref')
+          branch=${existing:-automation/weekly-papers-$GITHUB_RUN_ID}
+          [[ "$branch" =~ ^automation/weekly-papers-[0-9]+$ ]]
+          echo "BRANCH=$branch" >> "$GITHUB_ENV"
+          echo "EXISTING=$existing" >> "$GITHUB_ENV"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git show-ref --verify --quiet "refs/remotes/origin/$branch"; then
+            if [[ -z "$existing" && -n "$(gh pr list --head "$branch" --base "$BASE" --state closed --json number --jq '.[].number')" ]]; then
+              echo "This run's proposal was already closed."
+              echo "FINISHED=true" >> "$GITHUB_ENV"
+              exit 0
+            fi
+            git worktree add --detach "$PAPERS" "origin/$branch"
+            git -C "$PAPERS" merge --no-edit "origin/$BASE"
+          else
+            [[ -z "$existing" ]]
+            git worktree add --detach "$PAPERS" "origin/$BASE"
+          fi
+
+      - name: Review official publications
+        if: env.FINISHED != 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python3 .github/scripts/curate_papers.py "$PAPERS/README.md" "$RUNNER_TEMP/paper-notes.md"
+
+      - name: Publish README changes for review
+        if: env.FINISHED != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$PAPERS"
+          if ! git diff --quiet -- README.md; then
+            git add -- README.md
+            git commit -m "Update curated 3D low-level vision papers" -m "$(cat "$RUNNER_TEMP/paper-notes.md")"
+          elif [[ -n "$EXISTING" ]]; then
+            # An up-to-date proposal needs no push. Reconcile its body after a partial retry below.
+            git switch --detach "origin/$BRANCH"
+          fi
+          if git diff --quiet "origin/$BASE" HEAD -- README.md; then
+            echo "No pending README changes."
+            exit 0
+          fi
+          if [[ -n "$(git diff --name-only "origin/$BASE"...HEAD -- . ':(exclude)README.md')" ]]; then
+            echo "The proposal includes files outside README.md." >&2
+            exit 1
+          fi
+          if [[ -n "$EXISTING" ]] && [[ -z "$(gh pr list --state open --head "$BRANCH" --base "$BASE" --json number --jq '.[].number')" ]]; then
+            echo "The proposal was closed during this run."
+            exit 0
+          fi
+          if [[ "$(git rev-parse HEAD)" != "$(git rev-parse -q --verify "refs/remotes/origin/$BRANCH" || true)" ]]; then
+            gh auth setup-git
+            git push origin "HEAD:refs/heads/$BRANCH"
+          fi
+          body="$RUNNER_TEMP/weekly-pr.md"
+          git log --reverse --no-merges --format=%b --author='github-actions' "origin/$BASE..HEAD" > "$body"
+          pr=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          if [[ -n "$pr" ]]; then
+            current=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '.body')
+            if [[ "$current" != "$(cat "$body")" ]]; then
+              gh api --method PATCH "repos/$GITHUB_REPOSITORY/pulls/$pr" -F "body=@$body" --silent
+            fi
+          else
+            gh pr create --base "$BASE" --head "$BRANCH" --title "Weekly 3D low-level vision paper updates" --body-file "$body"
+          fi
