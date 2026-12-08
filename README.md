@@ -1,12 +1,6 @@
 # Awesome-3D-Low Level Vision
 ###  <img src="./imgs/icon.png" width="20" style="vertical-align: middle;"> R<sup>3</sup>eVision: A Survey on Robust Rendering, Restoration, and Enhancement for 3D Low-Level Vision
 
-<p align="center">
-  <img src="imgs/paper_taxonomy.svg" alt="3D Low-Level Vision paper taxonomy generated from the README tables">
-</p>
-
-
-
 [![awesome](https://img.shields.io/badge/awesome-yes-critical?style=flat&logo=awesome-lists&labelColor=purple)](https://github.com/sindresorhus/awesome)
 [![Visitors](https://visitor-badge.laobi.icu/badge?page_id=CMLab-Korea.Awesome-3D-Low-Level-Vision)](https://github.com/CMLab-Korea/Awesome-3D-Low-Level-Vision)
 [![arXiv](https://img.shields.io/badge/arXiv-Preprint-b31b1b.svg)](https://arxiv.org/abs/2506.16262)
@@ -35,6 +29,7 @@ Neural rendering methods such as Neural Radiance Fields (NeRF) and 3D Gaussian S
 
 - [📣 News](#-news)
 - [🔖 Citation](#-citation)
+- [Paper Taxonomy](#paper-taxonomy)
 - [🔍 Survey Paper](#-survey-paper)
 - [📄 Paper List](#-paper-list)
 - [📊 Experimental Setup](#-experimental--setup)
@@ -78,6 +73,12 @@ Relevant links (e.g., arXiv, project page, code)
 Suggested placement (e.g., under “4.2. Deblurring in 3D LLV”)
 
 Our maintainers will review your submission and merge it if appropriate. We hope this page will grow into a collaborative hub for 3D Low-Level Vision (3D LLV) research, covering topics such as degradation-aware rendering, neural field restoration, and robust 3D reconstruction under real-world conditions.
+
+---
+
+## Paper Taxonomy
+
+[![3D Low-Level Vision taxonomy tree generated from the paper tables](imgs/paper_taxonomy.svg)](imgs/paper_taxonomy.svg)
 
 ---
 

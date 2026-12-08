@@ -1,7 +1,9 @@
 import unittest
 from xml.etree import ElementTree
 
-from build_taxonomy import CATEGORIES, read_papers, render
+from build_taxonomy import CATEGORIES, read_papers, render, split_lanes
+
+SVG = {"s": "http://www.w3.org/2000/svg"}
 
 
 def table(title):
@@ -27,9 +29,13 @@ class TaxonomyTest(unittest.TestCase):
         blocks = read_papers(readme)
         self.assertEqual(tuple(blocks), tuple(CATEGORIES))
         svg = render(blocks)
-        ElementTree.fromstring(svg)
+        root = ElementTree.fromstring(svg)
+        paper_titles = [x.text for x in root.findall("s:g[@class='paper']/s:title", SVG)]
+        self.assertEqual(len(paper_titles), len(CATEGORIES))
+        self.assertEqual(len(root.findall("s:g[@class='category']", SVG)), len(CATEGORIES))
+        self.assertGreater(len(root.findall("s:g[@class='edges']/s:path", SVG)), len(CATEGORIES))
         for label in CATEGORIES.values():
-            self.assertIn(label + " paper (CVPR 2026)", svg)
+            self.assertIn(label + " paper — CVPR 2026", paper_titles)
         for title in ("Detail paper", "Texture paper", "Evaluation paper"):
             self.assertNotIn(title, svg)
 
@@ -37,7 +43,12 @@ class TaxonomyTest(unittest.TestCase):
         readme = "### 4.2.1. Motion Deblurring\n" + table("Light &amp; Motion") + fixture()
         blocks = read_papers(readme)
         self.assertEqual(blocks["4.2"][0][0], "Motion Deblurring")
-        self.assertIn("Light &amp; Motion (CVPR 2026)", render(blocks))
+        self.assertIn("Light &amp; Motion — CVPR 2026", render(blocks))
+
+    def test_balances_long_branches_without_reordering(self):
+        lanes = list(split_lanes(list(range(23))))
+        self.assertEqual([len(lane) for lane in lanes], [8, 8, 7])
+        self.assertEqual([paper for lane in lanes for paper in lane], list(range(23)))
 
     def test_fails_if_expected_paper_table_disappears(self):
         readme = fixture().replace(table("Restoration paper"), "")
