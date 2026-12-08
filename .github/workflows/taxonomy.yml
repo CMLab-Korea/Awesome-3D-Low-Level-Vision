@@ -1,0 +1,45 @@
+name: Paper taxonomy
+
+# README is the source of truth. Refresh the checked-in SVG after a paper PR merges.
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - tools/build_taxonomy.py
+      - tools/test_build_taxonomy.py
+      - .github/workflows/taxonomy.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-taxonomy-main
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test and render the taxonomy
+        run: |
+          python -m unittest discover -s tools -p test_build_taxonomy.py
+          python tools/build_taxonomy.py
+      - name: Commit the SVG if it changed
+        run: |
+          if git diff --quiet -- imgs/paper_taxonomy.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imgs/paper_taxonomy.svg
+          git commit -m "Regenerate paper taxonomy from README"
+          git push origin HEAD:main
