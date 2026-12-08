@@ -425,12 +425,12 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 </tr>
 <tr>
   <td align="left">
-    <a href="https://arxiv.org/abs/2412.06424">
-      Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Video
+    <a href="https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009">
+      Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Videos
     </a>
   </td>
-  <td align="center">arXiv</td>
-  <td align="center">2024</td>
+  <td align="center">AAAI</td>
+  <td align="center">2026</td>
   <td align="center">Trajectory-based</td>
 </tr>
 <tr>
@@ -934,6 +934,17 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
   <td align="center">-</td>
 </tr>
 
+<tr>
+  <td align="left">
+    <a href="https://doi.org/10.1145/3829340.3842283">
+      CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction
+    </a>
+  </td>
+  <td align="center">SIGGRAPH Asia</td>
+  <td align="center">2026</td>
+  <td align="center">-</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -1140,6 +1151,17 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
   <td align="center">arXiv</td>
   <td align="center">2025</td>
   <td align="center"></td>   
+</tr>
+
+<tr>
+  <td align="left">
+    <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_L2DGS_Low-Light_Dynamic_Gaussian_Splatting_CVPR_2026_paper.html">
+      L<sup>2</sup>DGS: Low-Light Dynamic Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">CVPR</td>
+  <td align="center">2026</td>
+  <td align="center">Degradation Modeling-based</td>
 </tr>
 
 </tbody>
