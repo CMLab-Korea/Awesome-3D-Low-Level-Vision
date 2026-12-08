@@ -91,72 +91,119 @@ def read_papers(readme):
     return blocks
 
 
-WIDTH, MARGIN, GUTTER = 1360, 36, 24
-COL_WIDTH = (WIDTH - 2 * MARGIN - GUTTER) // 2
-WRAP = 66
+MARGIN = 27
+LANE_WIDTH = 166
+CATEGORY_GAP = 18
+PAPER_WIDTH = 144
+PAPER_HEIGHT = 69
+PAPER_STEP = 85
+MAX_PAPERS_PER_LANE = 11
+
+
+def split_lanes(papers):
+    """Distribute a long subgroup over balanced sibling columns."""
+    count = (len(papers) + MAX_PAPERS_PER_LANE - 1) // MAX_PAPERS_PER_LANE
+    size, extra = divmod(len(papers), count)
+    offset = 0
+    for lane in range(count):
+        end = offset + size + (lane < extra)
+        yield papers[offset:end]
+        offset = end
 
 
 def paper_lines(paper):
+    acronym, sep, _ = paper.title.partition(":")
+    # Preserve the full title in the SVG metadata and README table.
+    name = acronym if sep and len(acronym) <= 28 else paper.title
+    title = textwrap.wrap(name, width=22, max_lines=2, placeholder="…")
     venue = " ".join(x for x in (paper.venue, paper.year) if x and x != "-")
-    return textwrap.wrap(f"{paper.title} ({venue})" if venue else paper.title, width=WRAP)
+    return title + textwrap.wrap(venue, width=23, max_lines=2, placeholder="…")
 
 
 def render(blocks):
-    def category_height(groups):
-        return 67 + sum(
-            (27 if label else 0) + sum(16 * len(paper_lines(paper)) + 6 for paper in papers)
-            for label, papers in groups
+    category_layout = []
+    left = MARGIN
+    max_papers = 0
+    for key, groups in blocks.items():
+        group_layout = []
+        category_start = left
+        for label, papers in groups:
+            lanes = []
+            group_start = left
+            for lane in split_lanes(papers):
+                lanes.append((left, lane))
+                left += LANE_WIDTH
+                max_papers = max(max_papers, len(lane))
+            group_layout.append(((group_start + left) / 2, label, len(papers), lanes))
+        category_layout.append(((category_start + left) / 2, key, group_layout))
+        left += CATEGORY_GAP
+
+    width = left + MARGIN - CATEGORY_GAP
+    root_y, category_y, group_y, paper_y = 22, 111, 207, 319
+    height = paper_y + (max_papers - 1) * PAPER_STEP + PAPER_HEIGHT + MARGIN
+    count = sum(len(papers) for groups in blocks.values() for _, papers in groups)
+    edges = []
+    nodes = []
+
+    def branch(x0, y0, x1, y1):
+        bend = (y0 + y1) / 2
+        edges.append(
+            f'<path d="M {x0:g} {y0:g} C {x0:g} {bend:g}, {x1:g} {bend:g}, {x1:g} {y1:g}"/>'
         )
 
-    entries = list(blocks.items())
-    heights = [category_height(groups) + GUTTER for _, groups in entries]
-    split = min(range(1, len(entries)), key=lambda n: abs(sum(heights[:n]) - sum(heights[n:])))
-    height = 107 + max(sum(heights[:split]), sum(heights[split:]))
-    count = sum(len(papers) for groups in blocks.values() for _, papers in groups)
-    out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" '
-        f'width="{WIDTH}" height="{height}" role="img" aria-labelledby="title description">',
+    def box(kind, x, y, w, h, lines, detail=None):
+        nodes.append(f'<g class="{kind}">')
+        if detail:
+            nodes.append(f'<title>{escape(detail)}</title>')
+        nodes.append(f'<rect x="{x-w/2:g}" y="{y:g}" width="{w}" height="{h}" rx="3"/>')
+        top = y + h / 2 + 4.5 - 8 * (len(lines) - 1)
+        for i, line in enumerate(lines):
+            nodes.append(f'<text x="{x:g}" y="{top+16*i:g}">{escape(line)}</text>')
+        nodes.append("</g>")
+
+    box("root", width / 2, root_y, 274, 50, ["3D Low-Level Vision Paper Taxonomy", f"{count} paper entries"])
+    for x, key, groups in category_layout:
+        branch(width / 2, root_y + 50, x, category_y)
+        box("category", x, category_y, 202, 58,
+            textwrap.wrap(CATEGORIES[key], width=23))
+        for group_x, label, n_papers, lanes in groups:
+            if label:
+                branch(x, category_y + 58, group_x, group_y)
+                box("group", group_x, group_y, 154, 66,
+                    textwrap.wrap(label, width=23) + [f"{n_papers} papers"])
+            for lane_x, papers in lanes:
+                spine_x = lane_x + 2
+                spine_y = paper_y - 12
+                last_y = paper_y + (len(papers) - 1) * PAPER_STEP + PAPER_HEIGHT / 2
+                branch(group_x if label else x, group_y + 66 if label else category_y + 58,
+                       spine_x, spine_y)
+                edges.append(f'<path d="M {spine_x:g} {spine_y:g} V {last_y:g}"/>')
+                for i, paper in enumerate(papers):
+                    y = paper_y + i * PAPER_STEP
+                    middle = y + PAPER_HEIGHT / 2
+                    edges.append(f'<path d="M {spine_x:g} {middle:g} H {lane_x+14:g}"/>')
+                    box("paper", lane_x + 14 + PAPER_WIDTH / 2, y, PAPER_WIDTH, PAPER_HEIGHT,
+                        paper_lines(paper), f"{paper.title} — {paper.venue} {paper.year}".strip())
+
+    return "\n".join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        f'width="{width}" height="{height}" role="img" aria-labelledby="title description">',
         '<title id="title">3D Low-Level Vision Paper Taxonomy</title>',
-        f'<desc id="description">{count} README paper entries grouped by task. '
+        f'<desc id="description">Branching taxonomy of {count} entries in five research areas. '
         'Detail Enhancement and Texture Enhancement are excluded.</desc>',
-        '<style>text{font-family:system-ui,-apple-system,sans-serif}'
-        '.title{font-size:32px;font-weight:700;fill:#11233d}'
-        '.summary{font-size:15px;fill:#435572}'
-        '.category{font-size:20px;font-weight:700;fill:#153454}'
-        '.group{font-size:15px;font-weight:650;fill:#1d5675}'
-        '.paper{font-size:13.5px;fill:#172740}</style>',
-        f'<rect width="{WIDTH}" height="{height}" rx="18" fill="#f0f5fa"/>',
-        f'<text class="title" x="{MARGIN}" y="53">3D Low-Level Vision Paper Taxonomy</text>',
-        f'<text class="summary" x="{MARGIN}" y="80">{count} paper entries · '
-        f'{len(CATEGORIES)} research areas</text>',
-    ]
-    for column, items in enumerate((entries[:split], entries[split:])):
-        x, y = MARGIN + column * (COL_WIDTH + GUTTER), 105
-        for key, groups in items:
-            card_height = category_height(groups)
-            n = sum(len(papers) for _, papers in groups)
-            out.extend((
-                f'<rect x="{x}" y="{y}" width="{COL_WIDTH}" height="{card_height}" '
-                'rx="12" fill="#ffffff" stroke="#d0deec"/>',
-                f'<text class="category" x="{x+24}" y="{y+35}">{escape(CATEGORIES[key])}</text>',
-                f'<text class="summary" x="{x+COL_WIDTH-24}" y="{y+35}" '
-                f'text-anchor="end">{n}</text>',
-            ))
-            cursor = y + 65
-            for label, papers in groups:
-                if label:
-                    out.append(f'<text class="group" x="{x+24}" y="{cursor}">{escape(label)}</text>')
-                    cursor += 27
-                for paper in papers:
-                    lines = paper_lines(paper)
-                    out.append(f'<circle cx="{x+28}" cy="{cursor-4}" r="2.4" fill="#3784a3"/>')
-                    for line in lines:
-                        out.append(f'<text class="paper" x="{x+40}" y="{cursor}">{escape(line)}</text>')
-                        cursor += 16
-                    cursor += 6
-            y += card_height + GUTTER
-    out.append("</svg>")
-    return "\n".join(out) + "\n"
+        '<style>text{font-family:system-ui,-apple-system,sans-serif;text-anchor:middle;fill:#162334}'
+        '.edges{fill:none;stroke:#738397;stroke-width:1.35}'
+        '.root rect{fill:#dff1ff;stroke:#3189c3;stroke-width:1.6}'
+        '.root text{font-weight:700;font-size:14px}'
+        '.category rect{fill:#fff1c9;stroke:#d99524;stroke-width:1.5}'
+        '.category text{font-weight:700;font-size:15px}'
+        '.group rect{fill:#f2e8f9;stroke:#a06fbd;stroke-width:1.3}'
+        '.group text{font-weight:600;font-size:13px}'
+        '.paper rect{fill:#e8f4e8;stroke:#72a780;stroke-width:1.15}'
+        '.paper text{font-size:12px}</style>',
+        f'<rect width="{width}" height="{height}" fill="#ffffff"/>',
+        '<g class="edges">', *edges, "</g>", *nodes, "</svg>", "",
+    ])
 
 
 if __name__ == "__main__":

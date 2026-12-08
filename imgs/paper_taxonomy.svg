@@ -1,302 +1,761 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 2265" width="1360" height="2265" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2118 1180" width="2118" height="1180" role="img" aria-labelledby="title description">
 <title id="title">3D Low-Level Vision Paper Taxonomy</title>
-<desc id="description">90 README paper entries grouped by task. Detail Enhancement and Texture Enhancement are excluded.</desc>
-<style>text{font-family:system-ui,-apple-system,sans-serif}.title{font-size:32px;font-weight:700;fill:#11233d}.summary{font-size:15px;fill:#435572}.category{font-size:20px;font-weight:700;fill:#153454}.group{font-size:15px;font-weight:650;fill:#1d5675}.paper{font-size:13.5px;fill:#172740}</style>
-<rect width="1360" height="2265" rx="18" fill="#f0f5fa"/>
-<text class="title" x="36" y="53">3D Low-Level Vision Paper Taxonomy</text>
-<text class="summary" x="36" y="80">90 paper entries · 5 research areas</text>
-<rect x="36" y="105" width="632" height="1011" rx="12" fill="#ffffff" stroke="#d0deec"/>
-<text class="category" x="60" y="140">Super-Resolution</text>
-<text class="summary" x="644" y="140" text-anchor="end">23</text>
-<text class="group" x="60" y="170">Predictive Method</text>
-<circle cx="64" cy="193" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="197">Multi-task View Synthesis with Neural Radiance Fields (ACM MM</text>
-<text class="paper" x="76" y="213">2022)</text>
-<circle cx="64" cy="231" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="235">RefSR-NeRF: Towards High Fidelity and Super Resolution View</text>
-<text class="paper" x="76" y="251">Synthesis (CVPR 2023)</text>
-<circle cx="64" cy="269" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="273">Cross-Guided Optimization of Radiance Fields With Multi-View Image</text>
-<text class="paper" x="76" y="289">Super-Resolution for High-Resolution Novel View Synthesis (CVPR</text>
-<text class="paper" x="76" y="305">2023)</text>
-<circle cx="64" cy="323" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="327">ZS-SRT: An Efficient Zero-Shot Super-Resolution Training Method</text>
-<text class="paper" x="76" y="343">for Neural Radiance Fields (arXiv 2023)</text>
-<circle cx="64" cy="361" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="365">FastSR-NeRF: Improving NeRF Efficiency on Consumer Devices With a</text>
-<text class="paper" x="76" y="381">Simple Super-Resolution Pipeline (WACV 2024)</text>
-<circle cx="64" cy="399" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="403">SRGS: Super-Resolution 3D Gaussian Splatting (arXiv 2024)</text>
-<circle cx="64" cy="421" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="425">SuperGS: Super-Resolution 3D Gaussian Splatting Enhanced by</text>
-<text class="paper" x="76" y="441">Variational Residual Features and Uncertainty-Augmented Learning</text>
-<text class="paper" x="76" y="457">(arXiv 2024)</text>
-<circle cx="64" cy="475" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="479">IE-SRGS: An Internal-External Knowledge Fusion Framework for High-</text>
-<text class="paper" x="76" y="495">Fidelity 3D Gaussian Splatting Super-Resolution (AAAI 2026)</text>
-<circle cx="64" cy="513" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="517">SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D</text>
-<text class="paper" x="76" y="533">Gaussian Splatting (arXiv 2025)</text>
-<circle cx="64" cy="551" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="555">MVGSR: Multi-View Consistent 3D Gaussian SR via Epipolar Guidance</text>
-<text class="paper" x="76" y="571">(arXiv 2025)</text>
-<circle cx="64" cy="589" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="593">SRSplat: Feed-Forward Super-Resolution Gaussian Splatting from</text>
-<text class="paper" x="76" y="609">Sparse Multi-View Images (AAAI 2026)</text>
-<circle cx="64" cy="627" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="631">SR3R: Rethinking Super-Resolution 3D Reconstruction With Feed-</text>
-<text class="paper" x="76" y="647">Forward Gaussian Splatting (CVPR 2026)</text>
-<circle cx="64" cy="665" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="669">MedGSSR: Generalizable Medical Image Super-Resolution 3D</text>
-<text class="paper" x="76" y="685">Reconstruction via Hierarchical Feed-forward Gaussian Splatting</text>
-<text class="paper" x="76" y="701">(ECCV 2026)</text>
-<circle cx="64" cy="719" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="723">SupIR-GS: Thermal Infrared Super-Resolution Novel View Synthesis</text>
-<text class="paper" x="76" y="739">with Imaging-Calibrated 3D Gaussian Splatting (ECCV 2026)</text>
-<circle cx="64" cy="757" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="761">Sequence Matters: Harnessing Video Models in 3D Super-Resolution</text>
-<text class="paper" x="76" y="777">(AAAI 2024)</text>
-<text class="group" x="60" y="799">Generative-based</text>
-<circle cx="64" cy="822" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="826">Super-NeRF: View-consistent Detail Generation for NeRF Super-</text>
-<text class="paper" x="76" y="842">resolution (TVCG 2024)</text>
-<circle cx="64" cy="860" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="864">DiSR-NeRF: Diffusion-Guided View-Consistent Super-Resolution NeRF</text>
-<text class="paper" x="76" y="880">(CVPR 2024)</text>
-<circle cx="64" cy="898" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="902">GaussianSR: 3D Gaussian Super-Resolution with 2D Diffusion Priors</text>
-<text class="paper" x="76" y="918">(arXiv 2024)</text>
-<circle cx="64" cy="936" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="940">S2Gaussian: Sparse-View Super-Resolution 3D Gaussian Splatting</text>
-<text class="paper" x="76" y="956">(CVPR 2025)</text>
-<circle cx="64" cy="974" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="978">Bridging Diffusion Models and 3D Representations: A 3D Consistent</text>
-<text class="paper" x="76" y="994">Super-Resolution Framework (ICCV 2025)</text>
-<circle cx="64" cy="1012" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1016">Arbitrary-Scale 3D Gaussian Super-Resolution (AAAI 2026)</text>
-<circle cx="64" cy="1034" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1038">SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D</text>
-<text class="paper" x="76" y="1054">Gaussian Splatting (CVPR 2026)</text>
-<circle cx="64" cy="1072" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1076">SuperGaussian: Repurposing Video Models for 3D Super Resolution</text>
-<text class="paper" x="76" y="1092">(ECCV 2024)</text>
-<rect x="36" y="1140" width="632" height="1099" rx="12" fill="#ffffff" stroke="#d0deec"/>
-<text class="category" x="60" y="1175">Deblurring</text>
-<text class="summary" x="644" y="1175" text-anchor="end">27</text>
-<text class="group" x="60" y="1205">Motion Deblurring</text>
-<circle cx="64" cy="1228" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1232">BAD-NeRF: Bundle Adjusted Deblur Neural Radiance Fields (CVPR</text>
-<text class="paper" x="76" y="1248">2023)</text>
-<circle cx="64" cy="1266" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1270">ExBluRF: Efficient Radiance Fields for Extreme Motion Blurred</text>
-<text class="paper" x="76" y="1286">Images (ICCV 2023)</text>
-<circle cx="64" cy="1304" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1308">DyBluRF: Dynamic Neural Radiance Fields from Blurry Monocular</text>
-<text class="paper" x="76" y="1324">Video (CVPR 2024)</text>
-<circle cx="64" cy="1342" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1346">CRiM-GS: Continuous Rigid Motion-Aware Gaussian Splatting from</text>
-<text class="paper" x="76" y="1362">Motion-Blurred Images (arXiv 2024)</text>
-<circle cx="64" cy="1380" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1384">Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Videos</text>
-<text class="paper" x="76" y="1400">(AAAI 2026)</text>
-<circle cx="64" cy="1418" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1422">CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from</text>
-<text class="paper" x="76" y="1438">Motion-Blurred Images (arXiv 2025)</text>
-<circle cx="64" cy="1456" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1460">BARD-GS: Blur-Aware Reconstruction of Dynamic Scenes via Gaussian</text>
-<text class="paper" x="76" y="1476">Splatting (CVPR 2025)</text>
-<circle cx="64" cy="1494" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1498">MoBGS: Motion Trajectory-based Dynamic 3D Gaussian Splatting for</text>
-<text class="paper" x="76" y="1514">Blurry Monocular Video (AAAI 2026)</text>
-<circle cx="64" cy="1532" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1536">MoBluRF: Motion Trajectory-based Neural Radiance Fields for Blurry</text>
-<text class="paper" x="76" y="1552">Monocular Video (TPAMI 2025)</text>
-<circle cx="64" cy="1570" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1574">MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic</text>
-<text class="paper" x="76" y="1590">Reconstruction via Gaussian Splatting (CVPR 2026)</text>
-<circle cx="64" cy="1608" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1612">E-NeRF: Neural Radiance Fields From a Moving Event Camera (IEEE</text>
-<text class="paper" x="76" y="1628">RAL 2023)</text>
-<circle cx="64" cy="1646" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1650">E2NeRF: Event Enhanced Neural Radiance Fields from Blurry Images</text>
-<text class="paper" x="76" y="1666">(ICCV 2023)</text>
-<circle cx="64" cy="1684" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1688">Mitigating Motion Blur in Neural Radiance Fields with Events and</text>
-<text class="paper" x="76" y="1704">Frames (CVPR 2024)</text>
-<circle cx="64" cy="1722" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1726">EvaGaussians: Event Stream Assisted Gaussian Splatting from Blurry</text>
-<text class="paper" x="76" y="1742">Images (arXiv 2024)</text>
-<circle cx="64" cy="1760" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1764">EaDeblur-GS: Event assisted 3D Deblur Reconstruction with Gaussian</text>
-<text class="paper" x="76" y="1780">Splatting (arXiv 2024)</text>
-<circle cx="64" cy="1798" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1802">DiET-GS: Diffusion Prior and Event Stream-Assisted Motion</text>
-<text class="paper" x="76" y="1818">Deblurring 3D Gaussian Splatting (CVPR 2025)</text>
-<circle cx="64" cy="1836" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1840">Motion-Aware Animatable Gaussian Avatars Deblurring (CVPR 2026)</text>
-<text class="group" x="60" y="1862">Motion and Defocus Deblurring</text>
-<circle cx="64" cy="1885" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1889">Deblur-NeRF: Neural Radiance Fields From Blurry Images (CVPR 2022)</text>
-<circle cx="64" cy="1907" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1911">PDRF: Progressively Deblurring Radiance Field for Fast and Robust</text>
-<text class="paper" x="76" y="1927">Scene Reconstruction from Blurry Images (arXiv 2022)</text>
-<circle cx="64" cy="1945" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1949">DP-NeRF: Deblurred Neural Radiance Field With Physical Scene</text>
-<text class="paper" x="76" y="1965">Priors (CVPR 2023)</text>
-<circle cx="64" cy="1983" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="1987">BAGS: Blur Agnostic Gaussian Splatting Through Multi-scale Kernel</text>
-<text class="paper" x="76" y="2003">Modeling (ECCV 2024)</text>
-<circle cx="64" cy="2021" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="2025">Deblurring 3D Gaussian Splatting (ECCV 2024)</text>
-<circle cx="64" cy="2043" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="2047">Exploiting Deblurring Networks for Radiance Fields (CVPR 2025)</text>
-<circle cx="64" cy="2065" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="2069">DynaMoDe-NeRF: Motion-aware Deblurring Neural Radiance Field for</text>
-<text class="paper" x="76" y="2085">Dynamic Scenes (CVPR 2025)</text>
-<circle cx="64" cy="2103" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="2107">Dynamic Gaussian Splatting from Defocused and Motion-blurred</text>
-<text class="paper" x="76" y="2123">Monocular Videos (NeurIPS 2025)</text>
-<circle cx="64" cy="2141" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="2145">DOF-GS: Adjustable Depth-of-Field 3D Gaussian Splatting for Post-</text>
-<text class="paper" x="76" y="2161">Capture Refocusing, Defocus Rendering and Blur Removal (arXiv</text>
-<text class="paper" x="76" y="2177">2024)</text>
-<circle cx="64" cy="2195" r="2.4" fill="#3784a3"/>
-<text class="paper" x="76" y="2199">CoCoGaussian: Leveraging Circle of Confusion for Gaussian</text>
-<text class="paper" x="76" y="2215">Splatting from Defocused Images (CVPR 2025)</text>
-<rect x="692" y="105" width="632" height="501" rx="12" fill="#ffffff" stroke="#d0deec"/>
-<text class="category" x="716" y="140">Weather Degradation Removal</text>
-<text class="summary" x="1300" y="140" text-anchor="end">10</text>
-<text class="group" x="716" y="170">Physics-based</text>
-<circle cx="720" cy="193" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="197">DehazeNeRF: Multi-image Haze Removal and 3D Shape Reconstruction</text>
-<text class="paper" x="732" y="213">using Neural Radiance Fields (3DV 2024)</text>
-<circle cx="720" cy="231" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="235">Dehazing-NeRF: Neural Radiance Fields from Hazy Images (arXiv</text>
-<text class="paper" x="732" y="251">2023)</text>
-<circle cx="720" cy="269" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="273">ScatterNeRF: Seeing Through Fog with Physically-Based Inverse</text>
-<text class="paper" x="732" y="289">Neural Rendering (ICCV 2023)</text>
-<circle cx="720" cy="307" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="311">DehazeGS: Seeing Through Fog with 3D Gaussian Splatting (arXiv</text>
-<text class="paper" x="732" y="327">2025)</text>
-<circle cx="720" cy="345" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="349">I2-NeRF: Learning Neural Radiance Fields Under Physically-Grounded</text>
-<text class="paper" x="732" y="365">Media Interactions (NeurIPS 2025)</text>
-<circle cx="720" cy="383" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="387">NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather</text>
-<text class="paper" x="732" y="403">(CVPR 2026)</text>
-<text class="group" x="716" y="425">Detection-based</text>
-<circle cx="720" cy="448" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="452">DerainNeRF: 3D Scene Estimation with Adhesive Waterdrop Removal</text>
-<text class="paper" x="732" y="468">(ICRA 2024)</text>
-<circle cx="720" cy="486" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="490">WeatherGS: 3D Scene Reconstruction in Adverse Weather Conditions</text>
-<text class="paper" x="732" y="506">via Gaussian Splatting (arXiv 2024)</text>
-<circle cx="720" cy="524" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="528">DeRainGS: Gaussian Splatting for Enhanced Scene Reconstruction in</text>
-<text class="paper" x="732" y="544">Rainy Environments (AAAI 2025)</text>
-<circle cx="720" cy="562" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="566">NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather</text>
-<text class="paper" x="732" y="582">(CVPR 2026)</text>
-<rect x="692" y="630" width="632" height="501" rx="12" fill="#ffffff" stroke="#d0deec"/>
-<text class="category" x="716" y="665">Restoration</text>
-<text class="summary" x="1300" y="665" text-anchor="end">10</text>
-<text class="group" x="716" y="695">Reference-based</text>
-<circle cx="720" cy="718" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="722">NeRFLiX: High-Quality Neural View Synthesis by Learning a</text>
-<text class="paper" x="732" y="738">Degradation-Driven Inter-Viewpoint MiXer (CVPR 2023)</text>
-<circle cx="720" cy="756" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="760">RustNeRF: Robust Neural Radiance Field with Low-Quality Images</text>
-<text class="paper" x="732" y="776">(arXiv 2024)</text>
-<circle cx="720" cy="794" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="798">GAURA: Generalizable Approach for Unified Restoration and</text>
-<text class="paper" x="732" y="814">Rendering of Arbitrary Views (ECCV 2024)</text>
-<circle cx="720" cy="832" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="836">Towards Degradation-Robust Reconstruction in Generalizable NeRF</text>
-<text class="paper" x="732" y="852">(arXiv 2024)</text>
-<circle cx="720" cy="870" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="874">U2NeRF: Unsupervised Underwater Image Restoration and Neural</text>
-<text class="paper" x="732" y="890">Radiance Fields (arXiv 2024)</text>
-<text class="group" x="716" y="912">Generative-based</text>
-<circle cx="720" cy="935" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="939">RaFE: Generative Radiance Fields Restoration (ECCV 2024)</text>
-<circle cx="720" cy="957" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="961">Drantal-NeRF: Diffusion-Based Restoration for Anti-aliasing Neural</text>
-<text class="paper" x="732" y="977">Radiance Field (arXiv 2024)</text>
-<circle cx="720" cy="995" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="999">ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via</text>
-<text class="paper" x="732" y="1015">Self-guided Residual Diffusion (ICLR 2026)</text>
-<circle cx="720" cy="1033" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1037">Geometry-Aware Representation Denoising for Robust Multi-view 3D</text>
-<text class="paper" x="732" y="1053">Reconstruction (arXiv 2026)</text>
-<circle cx="720" cy="1071" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1075">CompMVR: Compression-Aware Multi-View Restoration Using Diffusion</text>
-<text class="paper" x="732" y="1091">Models for Geometrically Consistent 3D Reconstruction (SIGGRAPH</text>
-<text class="paper" x="732" y="1107">Asia 2026)</text>
-<rect x="692" y="1155" width="632" height="875" rx="12" fill="#ffffff" stroke="#d0deec"/>
-<text class="category" x="716" y="1190">Low-light Enhancement</text>
-<text class="summary" x="1300" y="1190" text-anchor="end">20</text>
-<circle cx="720" cy="1216" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1220">NeRF in the Dark: High Dynamic Range View Synthesis From Noisy Raw</text>
-<text class="paper" x="732" y="1236">Images (CVPR 2022)</text>
-<circle cx="720" cy="1254" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1258">Enhancing Neural Radiance Fields with Adaptive Multi-Exposure</text>
-<text class="paper" x="732" y="1274">Fusion: A Bilevel Optimization Approach for Novel View Synthesis</text>
-<text class="paper" x="732" y="1290">(AAAI 2024)</text>
-<circle cx="720" cy="1308" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1312">Bright-NeRF: Brightening Neural Radiance Field with Color</text>
-<text class="paper" x="732" y="1328">Restoration from Low-Light RAW Images (AAAI 2025)</text>
-<circle cx="720" cy="1346" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1350">Lighting up NeRF via Unsupervised Decomposition and Enhancement</text>
-<text class="paper" x="732" y="1366">(ICCV 2023)</text>
-<circle cx="720" cy="1384" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1388">Learning Novel View Synthesis from Heterogeneous Low-light</text>
-<text class="paper" x="732" y="1404">Captures (arXiv 2024)</text>
-<circle cx="720" cy="1422" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1426">Leveraging Thermal Modality to Enhance Reconstruction in Low-Light</text>
-<text class="paper" x="732" y="1442">Conditions (ECCV 2024)</text>
-<circle cx="720" cy="1460" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1464">Robust Low-light Scene Restoration via Illumination Transition</text>
-<text class="paper" x="732" y="1480">(ICCV 2025)</text>
-<circle cx="720" cy="1498" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1502">LLGS: Unsupervised Gaussian Splatting for Image Enhancement and</text>
-<text class="paper" x="732" y="1518">Reconstruction in Pure Dark Environment (arXiv 2025)</text>
-<circle cx="720" cy="1536" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1540">Aleth-NeRF: Illumination Adaptive NeRF with Concealing Field</text>
-<text class="paper" x="732" y="1556">Assumption (AAAI 2024)</text>
-<circle cx="720" cy="1574" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1578">Ambient-NeRF: Light Train Enhancing Neural Radiance Fields in Low-</text>
-<text class="paper" x="732" y="1594">Light Conditions with Ambient-Illumination (Multimedia Tools and</text>
-<text class="paper" x="732" y="1610">Applications 2024)</text>
-<circle cx="720" cy="1628" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1632">Gaussian in the Dark: Real-Time View Synthesis From Inconsistent</text>
-<text class="paper" x="732" y="1648">Dark Images Using Gaussian Splatting (Computer Graphics Forum</text>
-<text class="paper" x="732" y="1664">2024)</text>
-<circle cx="720" cy="1682" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1686">LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes</text>
-<text class="paper" x="732" y="1702">(NeurIPS 2024)</text>
-<circle cx="720" cy="1720" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1724">NeIF: Generalizable Illumination Neural Radiance Fields with</text>
-<text class="paper" x="732" y="1740">Implicit Feature Volume (IJCNN 2024)</text>
-<circle cx="720" cy="1758" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1762">GloNeRF: Boosting NeRF capabilities and multi-view consistency in</text>
-<text class="paper" x="732" y="1778">low-light environments (Computers &amp; Graphics 2025)</text>
-<circle cx="720" cy="1796" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1800">LLGS: Illuminating Gaussian Splatting via absorptance Modulation</text>
-<text class="paper" x="732" y="1816">(ICASSP 2025)</text>
-<circle cx="720" cy="1834" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1838">LITA-GS: Illumination-Agnostic Novel View Synthesis via Reference-</text>
-<text class="paper" x="732" y="1854">Free 3D Gaussian Splatting and Physical Prior (CVPR 2025)</text>
-<circle cx="720" cy="1872" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1876">Luminance-GS: Adapting 3D Gaussian Splatting to Challenging</text>
-<text class="paper" x="732" y="1892">Lighting Conditions with View-Adaptive Curve Adjustment (CVPR</text>
-<text class="paper" x="732" y="1908">2025)</text>
-<circle cx="720" cy="1926" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1930">I2-NeRF: Learning Neural Radiance Fields Under Physically-Grounded</text>
-<text class="paper" x="732" y="1946">Media Interactions (NeurIPS 2025)</text>
-<circle cx="720" cy="1964" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="1968">Lumos3D: A Single-Forward Framework for Low-Light 3D Scene</text>
-<text class="paper" x="732" y="1984">Restoration (arXiv 2025)</text>
-<circle cx="720" cy="2002" r="2.4" fill="#3784a3"/>
-<text class="paper" x="732" y="2006">L2DGS: Low-Light Dynamic Gaussian Splatting (CVPR 2026)</text>
+<desc id="description">Branching taxonomy of 90 entries in five research areas. Detail Enhancement and Texture Enhancement are excluded.</desc>
+<style>text{font-family:system-ui,-apple-system,sans-serif;text-anchor:middle;fill:#162334}.edges{fill:none;stroke:#738397;stroke-width:1.35}.root rect{fill:#dff1ff;stroke:#3189c3;stroke-width:1.6}.root text{font-weight:700;font-size:14px}.category rect{fill:#fff1c9;stroke:#d99524;stroke-width:1.5}.category text{font-weight:700;font-size:15px}.group rect{fill:#f2e8f9;stroke:#a06fbd;stroke-width:1.3}.group text{font-weight:600;font-size:13px}.paper rect{fill:#e8f4e8;stroke:#72a780;stroke-width:1.15}.paper text{font-size:12px}</style>
+<rect width="2118" height="1180" fill="#ffffff"/>
+<g class="edges">
+<path d="M 1059 72 C 1059 91.5, 276 91.5, 276 111"/>
+<path d="M 276 169 C 276 188, 193 188, 193 207"/>
+<path d="M 193 273 C 193 290, 29 290, 29 307"/>
+<path d="M 29 307 V 948.5"/>
+<path d="M 29 353.5 H 41"/>
+<path d="M 29 438.5 H 41"/>
+<path d="M 29 523.5 H 41"/>
+<path d="M 29 608.5 H 41"/>
+<path d="M 29 693.5 H 41"/>
+<path d="M 29 778.5 H 41"/>
+<path d="M 29 863.5 H 41"/>
+<path d="M 29 948.5 H 41"/>
+<path d="M 193 273 C 193 290, 195 290, 195 307"/>
+<path d="M 195 307 V 863.5"/>
+<path d="M 195 353.5 H 207"/>
+<path d="M 195 438.5 H 207"/>
+<path d="M 195 523.5 H 207"/>
+<path d="M 195 608.5 H 207"/>
+<path d="M 195 693.5 H 207"/>
+<path d="M 195 778.5 H 207"/>
+<path d="M 195 863.5 H 207"/>
+<path d="M 276 169 C 276 188, 442 188, 442 207"/>
+<path d="M 442 273 C 442 290, 361 290, 361 307"/>
+<path d="M 361 307 V 948.5"/>
+<path d="M 361 353.5 H 373"/>
+<path d="M 361 438.5 H 373"/>
+<path d="M 361 523.5 H 373"/>
+<path d="M 361 608.5 H 373"/>
+<path d="M 361 693.5 H 373"/>
+<path d="M 361 778.5 H 373"/>
+<path d="M 361 863.5 H 373"/>
+<path d="M 361 948.5 H 373"/>
+<path d="M 1059 72 C 1059 91.5, 792 91.5, 792 111"/>
+<path d="M 792 169 C 792 188, 709 188, 709 207"/>
+<path d="M 709 273 C 709 290, 545 290, 545 307"/>
+<path d="M 545 307 V 1033.5"/>
+<path d="M 545 353.5 H 557"/>
+<path d="M 545 438.5 H 557"/>
+<path d="M 545 523.5 H 557"/>
+<path d="M 545 608.5 H 557"/>
+<path d="M 545 693.5 H 557"/>
+<path d="M 545 778.5 H 557"/>
+<path d="M 545 863.5 H 557"/>
+<path d="M 545 948.5 H 557"/>
+<path d="M 545 1033.5 H 557"/>
+<path d="M 709 273 C 709 290, 711 290, 711 307"/>
+<path d="M 711 307 V 948.5"/>
+<path d="M 711 353.5 H 723"/>
+<path d="M 711 438.5 H 723"/>
+<path d="M 711 523.5 H 723"/>
+<path d="M 711 608.5 H 723"/>
+<path d="M 711 693.5 H 723"/>
+<path d="M 711 778.5 H 723"/>
+<path d="M 711 863.5 H 723"/>
+<path d="M 711 948.5 H 723"/>
+<path d="M 792 169 C 792 188, 958 188, 958 207"/>
+<path d="M 958 273 C 958 290, 877 290, 877 307"/>
+<path d="M 877 307 V 1118.5"/>
+<path d="M 877 353.5 H 889"/>
+<path d="M 877 438.5 H 889"/>
+<path d="M 877 523.5 H 889"/>
+<path d="M 877 608.5 H 889"/>
+<path d="M 877 693.5 H 889"/>
+<path d="M 877 778.5 H 889"/>
+<path d="M 877 863.5 H 889"/>
+<path d="M 877 948.5 H 889"/>
+<path d="M 877 1033.5 H 889"/>
+<path d="M 877 1118.5 H 889"/>
+<path d="M 1059 72 C 1059 91.5, 1225 91.5, 1225 111"/>
+<path d="M 1225 169 C 1225 188, 1142 188, 1142 207"/>
+<path d="M 1142 273 C 1142 290, 1061 290, 1061 307"/>
+<path d="M 1061 307 V 778.5"/>
+<path d="M 1061 353.5 H 1073"/>
+<path d="M 1061 438.5 H 1073"/>
+<path d="M 1061 523.5 H 1073"/>
+<path d="M 1061 608.5 H 1073"/>
+<path d="M 1061 693.5 H 1073"/>
+<path d="M 1061 778.5 H 1073"/>
+<path d="M 1225 169 C 1225 188, 1308 188, 1308 207"/>
+<path d="M 1308 273 C 1308 290, 1227 290, 1227 307"/>
+<path d="M 1227 307 V 608.5"/>
+<path d="M 1227 353.5 H 1239"/>
+<path d="M 1227 438.5 H 1239"/>
+<path d="M 1227 523.5 H 1239"/>
+<path d="M 1227 608.5 H 1239"/>
+<path d="M 1059 72 C 1059 91.5, 1575 91.5, 1575 111"/>
+<path d="M 1575 169 C 1575 188, 1492 188, 1492 207"/>
+<path d="M 1492 273 C 1492 290, 1411 290, 1411 307"/>
+<path d="M 1411 307 V 693.5"/>
+<path d="M 1411 353.5 H 1423"/>
+<path d="M 1411 438.5 H 1423"/>
+<path d="M 1411 523.5 H 1423"/>
+<path d="M 1411 608.5 H 1423"/>
+<path d="M 1411 693.5 H 1423"/>
+<path d="M 1575 169 C 1575 188, 1658 188, 1658 207"/>
+<path d="M 1658 273 C 1658 290, 1577 290, 1577 307"/>
+<path d="M 1577 307 V 693.5"/>
+<path d="M 1577 353.5 H 1589"/>
+<path d="M 1577 438.5 H 1589"/>
+<path d="M 1577 523.5 H 1589"/>
+<path d="M 1577 608.5 H 1589"/>
+<path d="M 1577 693.5 H 1589"/>
+<path d="M 1059 72 C 1059 91.5, 1925 91.5, 1925 111"/>
+<path d="M 1925 169 C 1925 238, 1761 238, 1761 307"/>
+<path d="M 1761 307 V 1118.5"/>
+<path d="M 1761 353.5 H 1773"/>
+<path d="M 1761 438.5 H 1773"/>
+<path d="M 1761 523.5 H 1773"/>
+<path d="M 1761 608.5 H 1773"/>
+<path d="M 1761 693.5 H 1773"/>
+<path d="M 1761 778.5 H 1773"/>
+<path d="M 1761 863.5 H 1773"/>
+<path d="M 1761 948.5 H 1773"/>
+<path d="M 1761 1033.5 H 1773"/>
+<path d="M 1761 1118.5 H 1773"/>
+<path d="M 1925 169 C 1925 238, 1927 238, 1927 307"/>
+<path d="M 1927 307 V 1118.5"/>
+<path d="M 1927 353.5 H 1939"/>
+<path d="M 1927 438.5 H 1939"/>
+<path d="M 1927 523.5 H 1939"/>
+<path d="M 1927 608.5 H 1939"/>
+<path d="M 1927 693.5 H 1939"/>
+<path d="M 1927 778.5 H 1939"/>
+<path d="M 1927 863.5 H 1939"/>
+<path d="M 1927 948.5 H 1939"/>
+<path d="M 1927 1033.5 H 1939"/>
+<path d="M 1927 1118.5 H 1939"/>
+</g>
+<g class="root">
+<rect x="922" y="22" width="274" height="50" rx="3"/>
+<text x="1059" y="43.5">3D Low-Level Vision Paper Taxonomy</text>
+<text x="1059" y="59.5">90 paper entries</text>
+</g>
+<g class="category">
+<rect x="175" y="111" width="202" height="58" rx="3"/>
+<text x="276" y="144.5">Super-Resolution</text>
+</g>
+<g class="group">
+<rect x="116" y="207" width="154" height="66" rx="3"/>
+<text x="193" y="236.5">Predictive Method</text>
+<text x="193" y="252.5">15 papers</text>
+</g>
+<g class="paper">
+<title>Multi-task View Synthesis with Neural Radiance Fields — ACM MM 2022</title>
+<rect x="41" y="319" width="144" height="69" rx="3"/>
+<text x="113" y="342">Multi-task View</text>
+<text x="113" y="358">Synthesis with Neural…</text>
+<text x="113" y="374">ACM MM 2022</text>
+</g>
+<g class="paper">
+<title>RefSR-NeRF: Towards High Fidelity and Super Resolution View Synthesis — CVPR 2023</title>
+<rect x="41" y="404" width="144" height="69" rx="3"/>
+<text x="113" y="435">RefSR-NeRF</text>
+<text x="113" y="451">CVPR 2023</text>
+</g>
+<g class="paper">
+<title>Cross-Guided Optimization of Radiance Fields With Multi-View Image Super-Resolution for High-Resolution Novel View Synthesis — CVPR 2023</title>
+<rect x="41" y="489" width="144" height="69" rx="3"/>
+<text x="113" y="512">Cross-Guided</text>
+<text x="113" y="528">Optimization of…</text>
+<text x="113" y="544">CVPR 2023</text>
+</g>
+<g class="paper">
+<title>ZS-SRT: An Efficient Zero-Shot Super-Resolution Training Method for Neural Radiance Fields — arXiv 2023</title>
+<rect x="41" y="574" width="144" height="69" rx="3"/>
+<text x="113" y="605">ZS-SRT</text>
+<text x="113" y="621">arXiv 2023</text>
+</g>
+<g class="paper">
+<title>FastSR-NeRF: Improving NeRF Efficiency on Consumer Devices With a Simple Super-Resolution Pipeline — WACV 2024</title>
+<rect x="41" y="659" width="144" height="69" rx="3"/>
+<text x="113" y="690">FastSR-NeRF</text>
+<text x="113" y="706">WACV 2024</text>
+</g>
+<g class="paper">
+<title>SRGS: Super-Resolution 3D Gaussian Splatting — arXiv 2024</title>
+<rect x="41" y="744" width="144" height="69" rx="3"/>
+<text x="113" y="775">SRGS</text>
+<text x="113" y="791">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>SuperGS: Super-Resolution 3D Gaussian Splatting Enhanced by Variational Residual Features and Uncertainty-Augmented Learning — arXiv 2024</title>
+<rect x="41" y="829" width="144" height="69" rx="3"/>
+<text x="113" y="860">SuperGS</text>
+<text x="113" y="876">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>IE-SRGS: An Internal-External Knowledge Fusion Framework for High-Fidelity 3D Gaussian Splatting Super-Resolution — AAAI 2026</title>
+<rect x="41" y="914" width="144" height="69" rx="3"/>
+<text x="113" y="945">IE-SRGS</text>
+<text x="113" y="961">AAAI 2026</text>
+</g>
+<g class="paper">
+<title>SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting — arXiv 2025</title>
+<rect x="207" y="319" width="144" height="69" rx="3"/>
+<text x="279" y="350">SplatSuRe</text>
+<text x="279" y="366">arXiv 2025</text>
+</g>
+<g class="paper">
+<title>MVGSR: Multi-View Consistent 3D Gaussian SR via Epipolar Guidance — arXiv 2025</title>
+<rect x="207" y="404" width="144" height="69" rx="3"/>
+<text x="279" y="435">MVGSR</text>
+<text x="279" y="451">arXiv 2025</text>
+</g>
+<g class="paper">
+<title>SRSplat: Feed-Forward Super-Resolution Gaussian Splatting from Sparse Multi-View Images — AAAI 2026</title>
+<rect x="207" y="489" width="144" height="69" rx="3"/>
+<text x="279" y="520">SRSplat</text>
+<text x="279" y="536">AAAI 2026</text>
+</g>
+<g class="paper">
+<title>SR3R: Rethinking Super-Resolution 3D Reconstruction With Feed-Forward Gaussian Splatting — CVPR 2026</title>
+<rect x="207" y="574" width="144" height="69" rx="3"/>
+<text x="279" y="605">SR3R</text>
+<text x="279" y="621">CVPR 2026</text>
+</g>
+<g class="paper">
+<title>MedGSSR: Generalizable Medical Image Super-Resolution 3D Reconstruction via Hierarchical Feed-forward Gaussian Splatting — ECCV 2026</title>
+<rect x="207" y="659" width="144" height="69" rx="3"/>
+<text x="279" y="690">MedGSSR</text>
+<text x="279" y="706">ECCV 2026</text>
+</g>
+<g class="paper">
+<title>SupIR-GS: Thermal Infrared Super-Resolution Novel View Synthesis with Imaging-Calibrated 3D Gaussian Splatting — ECCV 2026</title>
+<rect x="207" y="744" width="144" height="69" rx="3"/>
+<text x="279" y="775">SupIR-GS</text>
+<text x="279" y="791">ECCV 2026</text>
+</g>
+<g class="paper">
+<title>Sequence Matters: Harnessing Video Models in 3D Super-Resolution — AAAI 2024</title>
+<rect x="207" y="829" width="144" height="69" rx="3"/>
+<text x="279" y="860">Sequence Matters</text>
+<text x="279" y="876">AAAI 2024</text>
+</g>
+<g class="group">
+<rect x="365" y="207" width="154" height="66" rx="3"/>
+<text x="442" y="236.5">Generative-based</text>
+<text x="442" y="252.5">8 papers</text>
+</g>
+<g class="paper">
+<title>Super-NeRF: View-consistent Detail Generation for NeRF Super-resolution — TVCG 2024</title>
+<rect x="373" y="319" width="144" height="69" rx="3"/>
+<text x="445" y="350">Super-NeRF</text>
+<text x="445" y="366">TVCG 2024</text>
+</g>
+<g class="paper">
+<title>DiSR-NeRF: Diffusion-Guided View-Consistent Super-Resolution NeRF — CVPR 2024</title>
+<rect x="373" y="404" width="144" height="69" rx="3"/>
+<text x="445" y="435">DiSR-NeRF</text>
+<text x="445" y="451">CVPR 2024</text>
+</g>
+<g class="paper">
+<title>GaussianSR: 3D Gaussian Super-Resolution with 2D Diffusion Priors — arXiv 2024</title>
+<rect x="373" y="489" width="144" height="69" rx="3"/>
+<text x="445" y="520">GaussianSR</text>
+<text x="445" y="536">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>S2Gaussian: Sparse-View Super-Resolution 3D Gaussian Splatting — CVPR 2025</title>
+<rect x="373" y="574" width="144" height="69" rx="3"/>
+<text x="445" y="605">S2Gaussian</text>
+<text x="445" y="621">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>Bridging Diffusion Models and 3D Representations: A 3D Consistent Super-Resolution Framework — ICCV 2025</title>
+<rect x="373" y="659" width="144" height="69" rx="3"/>
+<text x="445" y="682">Bridging Diffusion</text>
+<text x="445" y="698">Models and 3D…</text>
+<text x="445" y="714">ICCV 2025</text>
+</g>
+<g class="paper">
+<title>Arbitrary-Scale 3D Gaussian Super-Resolution — AAAI 2026</title>
+<rect x="373" y="744" width="144" height="69" rx="3"/>
+<text x="445" y="767">Arbitrary-Scale 3D</text>
+<text x="445" y="783">Gaussian Super-…</text>
+<text x="445" y="799">AAAI 2026</text>
+</g>
+<g class="paper">
+<title>SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting — CVPR 2026</title>
+<rect x="373" y="829" width="144" height="69" rx="3"/>
+<text x="445" y="860">SplatSuRe</text>
+<text x="445" y="876">CVPR 2026</text>
+</g>
+<g class="paper">
+<title>SuperGaussian: Repurposing Video Models for 3D Super Resolution — ECCV 2024</title>
+<rect x="373" y="914" width="144" height="69" rx="3"/>
+<text x="445" y="945">SuperGaussian</text>
+<text x="445" y="961">ECCV 2024</text>
+</g>
+<g class="category">
+<rect x="691" y="111" width="202" height="58" rx="3"/>
+<text x="792" y="144.5">Deblurring</text>
+</g>
+<g class="group">
+<rect x="632" y="207" width="154" height="66" rx="3"/>
+<text x="709" y="236.5">Motion Deblurring</text>
+<text x="709" y="252.5">17 papers</text>
+</g>
+<g class="paper">
+<title>BAD-NeRF: Bundle Adjusted Deblur Neural Radiance Fields — CVPR 2023</title>
+<rect x="557" y="319" width="144" height="69" rx="3"/>
+<text x="629" y="350">BAD-NeRF</text>
+<text x="629" y="366">CVPR 2023</text>
+</g>
+<g class="paper">
+<title>ExBluRF: Efficient Radiance Fields for Extreme Motion Blurred Images — ICCV 2023</title>
+<rect x="557" y="404" width="144" height="69" rx="3"/>
+<text x="629" y="435">ExBluRF</text>
+<text x="629" y="451">ICCV 2023</text>
+</g>
+<g class="paper">
+<title>DyBluRF: Dynamic Neural Radiance Fields from Blurry Monocular Video — CVPR 2024</title>
+<rect x="557" y="489" width="144" height="69" rx="3"/>
+<text x="629" y="520">DyBluRF</text>
+<text x="629" y="536">CVPR 2024</text>
+</g>
+<g class="paper">
+<title>CRiM-GS: Continuous Rigid Motion-Aware Gaussian Splatting from Motion-Blurred Images — arXiv 2024</title>
+<rect x="557" y="574" width="144" height="69" rx="3"/>
+<text x="629" y="605">CRiM-GS</text>
+<text x="629" y="621">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Videos — AAAI 2026</title>
+<rect x="557" y="659" width="144" height="69" rx="3"/>
+<text x="629" y="690">Deblur4DGS</text>
+<text x="629" y="706">AAAI 2026</text>
+</g>
+<g class="paper">
+<title>CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images — arXiv 2025</title>
+<rect x="557" y="744" width="144" height="69" rx="3"/>
+<text x="629" y="775">CoMoGaussian</text>
+<text x="629" y="791">arXiv 2025</text>
+</g>
+<g class="paper">
+<title>BARD-GS: Blur-Aware Reconstruction of Dynamic Scenes via Gaussian Splatting — CVPR 2025</title>
+<rect x="557" y="829" width="144" height="69" rx="3"/>
+<text x="629" y="860">BARD-GS</text>
+<text x="629" y="876">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>MoBGS: Motion Trajectory-based Dynamic 3D Gaussian Splatting for Blurry Monocular Video — AAAI 2026</title>
+<rect x="557" y="914" width="144" height="69" rx="3"/>
+<text x="629" y="945">MoBGS</text>
+<text x="629" y="961">AAAI 2026</text>
+</g>
+<g class="paper">
+<title>MoBluRF: Motion Trajectory-based Neural Radiance Fields for Blurry Monocular Video — TPAMI 2025</title>
+<rect x="557" y="999" width="144" height="69" rx="3"/>
+<text x="629" y="1030">MoBluRF</text>
+<text x="629" y="1046">TPAMI 2025</text>
+</g>
+<g class="paper">
+<title>MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic Reconstruction via Gaussian Splatting — CVPR 2026</title>
+<rect x="723" y="319" width="144" height="69" rx="3"/>
+<text x="795" y="350">MSCD-GS</text>
+<text x="795" y="366">CVPR 2026</text>
+</g>
+<g class="paper">
+<title>E-NeRF: Neural Radiance Fields From a Moving Event Camera — IEEE RAL 2023</title>
+<rect x="723" y="404" width="144" height="69" rx="3"/>
+<text x="795" y="435">E-NeRF</text>
+<text x="795" y="451">IEEE RAL 2023</text>
+</g>
+<g class="paper">
+<title>E2NeRF: Event Enhanced Neural Radiance Fields from Blurry Images — ICCV 2023</title>
+<rect x="723" y="489" width="144" height="69" rx="3"/>
+<text x="795" y="520">E2NeRF</text>
+<text x="795" y="536">ICCV 2023</text>
+</g>
+<g class="paper">
+<title>Mitigating Motion Blur in Neural Radiance Fields with Events and Frames — CVPR 2024</title>
+<rect x="723" y="574" width="144" height="69" rx="3"/>
+<text x="795" y="597">Mitigating Motion Blur</text>
+<text x="795" y="613">in Neural Radiance…</text>
+<text x="795" y="629">CVPR 2024</text>
+</g>
+<g class="paper">
+<title>EvaGaussians: Event Stream Assisted Gaussian Splatting from Blurry Images — arXiv 2024</title>
+<rect x="723" y="659" width="144" height="69" rx="3"/>
+<text x="795" y="690">EvaGaussians</text>
+<text x="795" y="706">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>EaDeblur-GS: Event assisted 3D Deblur Reconstruction with Gaussian Splatting — arXiv 2024</title>
+<rect x="723" y="744" width="144" height="69" rx="3"/>
+<text x="795" y="775">EaDeblur-GS</text>
+<text x="795" y="791">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>DiET-GS: Diffusion Prior and Event Stream-Assisted Motion Deblurring 3D Gaussian Splatting — CVPR 2025</title>
+<rect x="723" y="829" width="144" height="69" rx="3"/>
+<text x="795" y="860">DiET-GS</text>
+<text x="795" y="876">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>Motion-Aware Animatable Gaussian Avatars Deblurring — CVPR 2026</title>
+<rect x="723" y="914" width="144" height="69" rx="3"/>
+<text x="795" y="937">Motion-Aware</text>
+<text x="795" y="953">Animatable Gaussian…</text>
+<text x="795" y="969">CVPR 2026</text>
+</g>
+<g class="group">
+<rect x="881" y="207" width="154" height="66" rx="3"/>
+<text x="958" y="228.5">Motion and Defocus</text>
+<text x="958" y="244.5">Deblurring</text>
+<text x="958" y="260.5">10 papers</text>
+</g>
+<g class="paper">
+<title>Deblur-NeRF: Neural Radiance Fields From Blurry Images — CVPR 2022</title>
+<rect x="889" y="319" width="144" height="69" rx="3"/>
+<text x="961" y="350">Deblur-NeRF</text>
+<text x="961" y="366">CVPR 2022</text>
+</g>
+<g class="paper">
+<title>PDRF: Progressively Deblurring Radiance Field for Fast and Robust Scene Reconstruction from Blurry Images — arXiv 2022</title>
+<rect x="889" y="404" width="144" height="69" rx="3"/>
+<text x="961" y="435">PDRF</text>
+<text x="961" y="451">arXiv 2022</text>
+</g>
+<g class="paper">
+<title>DP-NeRF: Deblurred Neural Radiance Field With Physical Scene Priors — CVPR 2023</title>
+<rect x="889" y="489" width="144" height="69" rx="3"/>
+<text x="961" y="520">DP-NeRF</text>
+<text x="961" y="536">CVPR 2023</text>
+</g>
+<g class="paper">
+<title>BAGS: Blur Agnostic Gaussian Splatting Through Multi-scale Kernel Modeling — ECCV 2024</title>
+<rect x="889" y="574" width="144" height="69" rx="3"/>
+<text x="961" y="605">BAGS</text>
+<text x="961" y="621">ECCV 2024</text>
+</g>
+<g class="paper">
+<title>Deblurring 3D Gaussian Splatting — ECCV 2024</title>
+<rect x="889" y="659" width="144" height="69" rx="3"/>
+<text x="961" y="682">Deblurring 3D Gaussian</text>
+<text x="961" y="698">Splatting</text>
+<text x="961" y="714">ECCV 2024</text>
+</g>
+<g class="paper">
+<title>Exploiting Deblurring Networks for Radiance Fields — CVPR 2025</title>
+<rect x="889" y="744" width="144" height="69" rx="3"/>
+<text x="961" y="767">Exploiting Deblurring</text>
+<text x="961" y="783">Networks for Radiance…</text>
+<text x="961" y="799">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>DynaMoDe-NeRF: Motion-aware Deblurring Neural Radiance Field for Dynamic Scenes — CVPR 2025</title>
+<rect x="889" y="829" width="144" height="69" rx="3"/>
+<text x="961" y="860">DynaMoDe-NeRF</text>
+<text x="961" y="876">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>Dynamic Gaussian Splatting from Defocused and Motion-blurred Monocular Videos — NeurIPS 2025</title>
+<rect x="889" y="914" width="144" height="69" rx="3"/>
+<text x="961" y="937">Dynamic Gaussian</text>
+<text x="961" y="953">Splatting from…</text>
+<text x="961" y="969">NeurIPS 2025</text>
+</g>
+<g class="paper">
+<title>DOF-GS: Adjustable Depth-of-Field 3D Gaussian Splatting for Post-Capture Refocusing, Defocus Rendering and Blur Removal — arXiv 2024</title>
+<rect x="889" y="999" width="144" height="69" rx="3"/>
+<text x="961" y="1030">DOF-GS</text>
+<text x="961" y="1046">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>CoCoGaussian: Leveraging Circle of Confusion for Gaussian Splatting from Defocused Images — CVPR 2025</title>
+<rect x="889" y="1084" width="144" height="69" rx="3"/>
+<text x="961" y="1115">CoCoGaussian</text>
+<text x="961" y="1131">CVPR 2025</text>
+</g>
+<g class="category">
+<rect x="1124" y="111" width="202" height="58" rx="3"/>
+<text x="1225" y="136.5">Weather Degradation</text>
+<text x="1225" y="152.5">Removal</text>
+</g>
+<g class="group">
+<rect x="1065" y="207" width="154" height="66" rx="3"/>
+<text x="1142" y="236.5">Physics-based</text>
+<text x="1142" y="252.5">6 papers</text>
+</g>
+<g class="paper">
+<title>DehazeNeRF: Multi-image Haze Removal and 3D Shape Reconstruction using Neural Radiance Fields — 3DV 2024</title>
+<rect x="1073" y="319" width="144" height="69" rx="3"/>
+<text x="1145" y="350">DehazeNeRF</text>
+<text x="1145" y="366">3DV 2024</text>
+</g>
+<g class="paper">
+<title>Dehazing-NeRF: Neural Radiance Fields from Hazy Images — arXiv 2023</title>
+<rect x="1073" y="404" width="144" height="69" rx="3"/>
+<text x="1145" y="435">Dehazing-NeRF</text>
+<text x="1145" y="451">arXiv 2023</text>
+</g>
+<g class="paper">
+<title>ScatterNeRF: Seeing Through Fog with Physically-Based Inverse Neural Rendering — ICCV 2023</title>
+<rect x="1073" y="489" width="144" height="69" rx="3"/>
+<text x="1145" y="520">ScatterNeRF</text>
+<text x="1145" y="536">ICCV 2023</text>
+</g>
+<g class="paper">
+<title>DehazeGS: Seeing Through Fog with 3D Gaussian Splatting — arXiv 2025</title>
+<rect x="1073" y="574" width="144" height="69" rx="3"/>
+<text x="1145" y="605">DehazeGS</text>
+<text x="1145" y="621">arXiv 2025</text>
+</g>
+<g class="paper">
+<title>I2-NeRF: Learning Neural Radiance Fields Under Physically-Grounded Media Interactions — NeurIPS 2025</title>
+<rect x="1073" y="659" width="144" height="69" rx="3"/>
+<text x="1145" y="690">I2-NeRF</text>
+<text x="1145" y="706">NeurIPS 2025</text>
+</g>
+<g class="paper">
+<title>NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather — CVPR 2026</title>
+<rect x="1073" y="744" width="144" height="69" rx="3"/>
+<text x="1145" y="775">NimbusGS</text>
+<text x="1145" y="791">CVPR 2026</text>
+</g>
+<g class="group">
+<rect x="1231" y="207" width="154" height="66" rx="3"/>
+<text x="1308" y="236.5">Detection-based</text>
+<text x="1308" y="252.5">4 papers</text>
+</g>
+<g class="paper">
+<title>DerainNeRF: 3D Scene Estimation with Adhesive Waterdrop Removal — ICRA 2024</title>
+<rect x="1239" y="319" width="144" height="69" rx="3"/>
+<text x="1311" y="350">DerainNeRF</text>
+<text x="1311" y="366">ICRA 2024</text>
+</g>
+<g class="paper">
+<title>WeatherGS: 3D Scene Reconstruction in Adverse Weather Conditions via Gaussian Splatting — arXiv 2024</title>
+<rect x="1239" y="404" width="144" height="69" rx="3"/>
+<text x="1311" y="435">WeatherGS</text>
+<text x="1311" y="451">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>DeRainGS: Gaussian Splatting for Enhanced Scene Reconstruction in Rainy Environments — AAAI 2025</title>
+<rect x="1239" y="489" width="144" height="69" rx="3"/>
+<text x="1311" y="520">DeRainGS</text>
+<text x="1311" y="536">AAAI 2025</text>
+</g>
+<g class="paper">
+<title>NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather — CVPR 2026</title>
+<rect x="1239" y="574" width="144" height="69" rx="3"/>
+<text x="1311" y="605">NimbusGS</text>
+<text x="1311" y="621">CVPR 2026</text>
+</g>
+<g class="category">
+<rect x="1474" y="111" width="202" height="58" rx="3"/>
+<text x="1575" y="144.5">Restoration</text>
+</g>
+<g class="group">
+<rect x="1415" y="207" width="154" height="66" rx="3"/>
+<text x="1492" y="236.5">Reference-based</text>
+<text x="1492" y="252.5">5 papers</text>
+</g>
+<g class="paper">
+<title>NeRFLiX: High-Quality Neural View Synthesis by Learning a Degradation-Driven Inter-Viewpoint MiXer — CVPR 2023</title>
+<rect x="1423" y="319" width="144" height="69" rx="3"/>
+<text x="1495" y="350">NeRFLiX</text>
+<text x="1495" y="366">CVPR 2023</text>
+</g>
+<g class="paper">
+<title>RustNeRF: Robust Neural Radiance Field with Low-Quality Images — arXiv 2024</title>
+<rect x="1423" y="404" width="144" height="69" rx="3"/>
+<text x="1495" y="435">RustNeRF</text>
+<text x="1495" y="451">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>GAURA: Generalizable Approach for Unified Restoration and Rendering of Arbitrary Views — ECCV 2024</title>
+<rect x="1423" y="489" width="144" height="69" rx="3"/>
+<text x="1495" y="520">GAURA</text>
+<text x="1495" y="536">ECCV 2024</text>
+</g>
+<g class="paper">
+<title>Towards Degradation-Robust Reconstruction in Generalizable NeRF — arXiv 2024</title>
+<rect x="1423" y="574" width="144" height="69" rx="3"/>
+<text x="1495" y="597">Towards Degradation-</text>
+<text x="1495" y="613">Robust Reconstruction…</text>
+<text x="1495" y="629">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>U2NeRF: Unsupervised Underwater Image Restoration and Neural Radiance Fields — arXiv 2024</title>
+<rect x="1423" y="659" width="144" height="69" rx="3"/>
+<text x="1495" y="690">U2NeRF</text>
+<text x="1495" y="706">arXiv 2024</text>
+</g>
+<g class="group">
+<rect x="1581" y="207" width="154" height="66" rx="3"/>
+<text x="1658" y="236.5">Generative-based</text>
+<text x="1658" y="252.5">5 papers</text>
+</g>
+<g class="paper">
+<title>RaFE: Generative Radiance Fields Restoration — ECCV 2024</title>
+<rect x="1589" y="319" width="144" height="69" rx="3"/>
+<text x="1661" y="350">RaFE</text>
+<text x="1661" y="366">ECCV 2024</text>
+</g>
+<g class="paper">
+<title>Drantal-NeRF: Diffusion-Based Restoration for Anti-aliasing Neural Radiance Field — arXiv 2024</title>
+<rect x="1589" y="404" width="144" height="69" rx="3"/>
+<text x="1661" y="435">Drantal-NeRF</text>
+<text x="1661" y="451">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via Self-guided Residual Diffusion — ICLR 2026</title>
+<rect x="1589" y="489" width="144" height="69" rx="3"/>
+<text x="1661" y="520">ReSplat</text>
+<text x="1661" y="536">ICLR 2026</text>
+</g>
+<g class="paper">
+<title>Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction — arXiv 2026</title>
+<rect x="1589" y="574" width="144" height="69" rx="3"/>
+<text x="1661" y="597">Geometry-Aware</text>
+<text x="1661" y="613">Representation…</text>
+<text x="1661" y="629">arXiv 2026</text>
+</g>
+<g class="paper">
+<title>CompMVR: Compression-Aware Multi-View Restoration Using Diffusion Models for Geometrically Consistent 3D Reconstruction — SIGGRAPH Asia 2026</title>
+<rect x="1589" y="659" width="144" height="69" rx="3"/>
+<text x="1661" y="690">CompMVR</text>
+<text x="1661" y="706">SIGGRAPH Asia 2026</text>
+</g>
+<g class="category">
+<rect x="1824" y="111" width="202" height="58" rx="3"/>
+<text x="1925" y="144.5">Low-light Enhancement</text>
+</g>
+<g class="paper">
+<title>NeRF in the Dark: High Dynamic Range View Synthesis From Noisy Raw Images — CVPR 2022</title>
+<rect x="1773" y="319" width="144" height="69" rx="3"/>
+<text x="1845" y="350">NeRF in the Dark</text>
+<text x="1845" y="366">CVPR 2022</text>
+</g>
+<g class="paper">
+<title>Enhancing Neural Radiance Fields with Adaptive Multi-Exposure Fusion: A Bilevel Optimization Approach for Novel View Synthesis — AAAI 2024</title>
+<rect x="1773" y="404" width="144" height="69" rx="3"/>
+<text x="1845" y="427">Enhancing Neural</text>
+<text x="1845" y="443">Radiance Fields with…</text>
+<text x="1845" y="459">AAAI 2024</text>
+</g>
+<g class="paper">
+<title>Bright-NeRF: Brightening Neural Radiance Field with Color Restoration from Low-Light RAW Images — AAAI 2025</title>
+<rect x="1773" y="489" width="144" height="69" rx="3"/>
+<text x="1845" y="520">Bright-NeRF</text>
+<text x="1845" y="536">AAAI 2025</text>
+</g>
+<g class="paper">
+<title>Lighting up NeRF via Unsupervised Decomposition and Enhancement — ICCV 2023</title>
+<rect x="1773" y="574" width="144" height="69" rx="3"/>
+<text x="1845" y="597">Lighting up NeRF via</text>
+<text x="1845" y="613">Unsupervised…</text>
+<text x="1845" y="629">ICCV 2023</text>
+</g>
+<g class="paper">
+<title>Learning Novel View Synthesis from Heterogeneous Low-light Captures — arXiv 2024</title>
+<rect x="1773" y="659" width="144" height="69" rx="3"/>
+<text x="1845" y="682">Learning Novel View</text>
+<text x="1845" y="698">Synthesis from…</text>
+<text x="1845" y="714">arXiv 2024</text>
+</g>
+<g class="paper">
+<title>Leveraging Thermal Modality to Enhance Reconstruction in Low-Light Conditions — ECCV 2024</title>
+<rect x="1773" y="744" width="144" height="69" rx="3"/>
+<text x="1845" y="767">Leveraging Thermal</text>
+<text x="1845" y="783">Modality to Enhance…</text>
+<text x="1845" y="799">ECCV 2024</text>
+</g>
+<g class="paper">
+<title>Robust Low-light Scene Restoration via Illumination Transition — ICCV 2025</title>
+<rect x="1773" y="829" width="144" height="69" rx="3"/>
+<text x="1845" y="852">Robust Low-light Scene</text>
+<text x="1845" y="868">Restoration via…</text>
+<text x="1845" y="884">ICCV 2025</text>
+</g>
+<g class="paper">
+<title>LLGS: Unsupervised Gaussian Splatting for Image Enhancement and Reconstruction in Pure Dark Environment — arXiv 2025</title>
+<rect x="1773" y="914" width="144" height="69" rx="3"/>
+<text x="1845" y="945">LLGS</text>
+<text x="1845" y="961">arXiv 2025</text>
+</g>
+<g class="paper">
+<title>Aleth-NeRF: Illumination Adaptive NeRF with Concealing Field Assumption — AAAI 2024</title>
+<rect x="1773" y="999" width="144" height="69" rx="3"/>
+<text x="1845" y="1030">Aleth-NeRF</text>
+<text x="1845" y="1046">AAAI 2024</text>
+</g>
+<g class="paper">
+<title>Ambient-NeRF: Light Train Enhancing Neural Radiance Fields in Low-Light Conditions with Ambient-Illumination — Multimedia Tools and Applications 2024</title>
+<rect x="1773" y="1084" width="144" height="69" rx="3"/>
+<text x="1845" y="1107">Ambient-NeRF</text>
+<text x="1845" y="1123">Multimedia Tools and</text>
+<text x="1845" y="1139">Applications 2024</text>
+</g>
+<g class="paper">
+<title>Gaussian in the Dark: Real-Time View Synthesis From Inconsistent Dark Images Using Gaussian Splatting — Computer Graphics Forum 2024</title>
+<rect x="1939" y="319" width="144" height="69" rx="3"/>
+<text x="2011" y="342">Gaussian in the Dark</text>
+<text x="2011" y="358">Computer Graphics Forum</text>
+<text x="2011" y="374">2024</text>
+</g>
+<g class="paper">
+<title>LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes — NeurIPS 2024</title>
+<rect x="1939" y="404" width="144" height="69" rx="3"/>
+<text x="2011" y="435">LuSh-NeRF</text>
+<text x="2011" y="451">NeurIPS 2024</text>
+</g>
+<g class="paper">
+<title>NeIF: Generalizable Illumination Neural Radiance Fields with Implicit Feature Volume — IJCNN 2024</title>
+<rect x="1939" y="489" width="144" height="69" rx="3"/>
+<text x="2011" y="520">NeIF</text>
+<text x="2011" y="536">IJCNN 2024</text>
+</g>
+<g class="paper">
+<title>GloNeRF: Boosting NeRF capabilities and multi-view consistency in low-light environments — Computers &amp; Graphics 2025</title>
+<rect x="1939" y="574" width="144" height="69" rx="3"/>
+<text x="2011" y="597">GloNeRF</text>
+<text x="2011" y="613">Computers &amp; Graphics</text>
+<text x="2011" y="629">2025</text>
+</g>
+<g class="paper">
+<title>LLGS: Illuminating Gaussian Splatting via absorptance Modulation — ICASSP 2025</title>
+<rect x="1939" y="659" width="144" height="69" rx="3"/>
+<text x="2011" y="690">LLGS</text>
+<text x="2011" y="706">ICASSP 2025</text>
+</g>
+<g class="paper">
+<title>LITA-GS: Illumination-Agnostic Novel View Synthesis via Reference-Free 3D Gaussian Splatting and Physical Prior — CVPR 2025</title>
+<rect x="1939" y="744" width="144" height="69" rx="3"/>
+<text x="2011" y="775">LITA-GS</text>
+<text x="2011" y="791">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment — CVPR 2025</title>
+<rect x="1939" y="829" width="144" height="69" rx="3"/>
+<text x="2011" y="860">Luminance-GS</text>
+<text x="2011" y="876">CVPR 2025</text>
+</g>
+<g class="paper">
+<title>I2-NeRF: Learning Neural Radiance Fields Under Physically-Grounded Media Interactions — NeurIPS 2025</title>
+<rect x="1939" y="914" width="144" height="69" rx="3"/>
+<text x="2011" y="945">I2-NeRF</text>
+<text x="2011" y="961">NeurIPS 2025</text>
+</g>
+<g class="paper">
+<title>Lumos3D: A Single-Forward Framework for Low-Light 3D Scene Restoration — arXiv 2025</title>
+<rect x="1939" y="999" width="144" height="69" rx="3"/>
+<text x="2011" y="1030">Lumos3D</text>
+<text x="2011" y="1046">arXiv 2025</text>
+</g>
+<g class="paper">
+<title>L2DGS: Low-Light Dynamic Gaussian Splatting — CVPR 2026</title>
+<rect x="1939" y="1084" width="144" height="69" rx="3"/>
+<text x="2011" y="1115">L2DGS</text>
+<text x="2011" y="1131">CVPR 2026</text>
+</g>
 </svg>
