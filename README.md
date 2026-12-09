@@ -193,16 +193,6 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 <td align="center">Image-based</td>
 </tr>
 
-<tr>
-  <td align="left">
-    <a href="https://arxiv.org/pdf/2512.02172">
-      SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting
-    </a>
-  </td>
-  <td align="center">arXiv</td>
-  <td align="center">2025</td>
-<td align="center">Image-based</td>
-</tr>
 
 <tr>
   <td align="left">
@@ -348,7 +338,7 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 
 <tr>
   <td align="left">
-    <a href=https:"https://arxiv.org/pdf/2512.02172">
+    <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Asthana_SplatSuRe_Selective_Super-Resolution_for_Multi-view_Consistent_3D_Gaussian_Splatting_CVPR_2026_paper.pdf">
       SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting
     </a>
   </td>
@@ -436,11 +426,11 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 </tr>
 <tr>
   <td align="left">
-    <a href="https://arxiv.org/abs/2503.05332">
+    <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Lee_CoMoGaussian_Continuous_Motion-Aware_Gaussian_Splatting_from_Motion-Blurred_Images_ICCV_2025_paper.pdf">
       CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images
     </a>
   </td>
-  <td align="center">arXiv</td>
+  <td align="center">ICCV</td>
   <td align="center">2025</td>
   <td align="center">Trajectory-based</td>
 </tr>
@@ -517,12 +507,12 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 </tr>
 <tr>
   <td align="left">
-    <a href="https://arxiv.org/abs/2405.20224">
+    <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_EvaGaussians_Event_Stream_Assisted_Gaussian_Splatting_from_Blurry_Images_ICCV_2025_paper.pdf">
       EvaGaussians: Event Stream Assisted Gaussian Splatting from Blurry Images
     </a>
   </td>
-  <td align="center">arXiv</td>
-  <td align="center">2024</td>
+  <td align="center">ICCV</td>
+  <td align="center">2025</td>
   <td align="center">Event-based</td>
 </tr>
 <tr>
@@ -585,12 +575,12 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 </tr>
 <tr>
   <td align="left">
-    <a href="https://arxiv.org/abs/2208.08049">
-      PDRF: Progressively Deblurring Radiance Field for Fast and Robust Scene Reconstruction from Blurry Images
+    <a href="https://ojs.aaai.org/index.php/AAAI/article/download/25295/25067">
+      PDRF: Progressively Deblurring Radiance Field for Fast Scene Reconstruction from Blurry Images
     </a>
   </td>
-  <td align="center">arXiv</td>
-  <td align="center">2022</td>
+  <td align="center">AAAI</td>
+  <td align="center">2023</td>
   <td align="center">Motion & Defocus</td>
 </tr>
 <tr>
@@ -655,12 +645,12 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
 </tr>
 <tr>
   <td align="left">
-    <a href="https://arxiv.org/abs/2405.17351">
+    <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_DOF-GS_Adjustable_Depth-of-Field_3D_Gaussian_Splatting_for_Post-Capture_Refocusing_Defocus_CVPR_2025_paper.pdf">
       DOF-GS: Adjustable Depth-of-Field 3D Gaussian Splatting for Post-Capture Refocusing, Defocus Rendering and Blur Removal
     </a>
   </td>
-  <td align="center">arXiv</td>
-  <td align="center">2024</td>
+  <td align="center">CVPR</td>
+  <td align="center">2025</td>
   <td align="center">Defocus</td>
 </tr>
 <tr>
@@ -1163,6 +1153,17 @@ We categorize recent 3D LLV papers by methodology (up to February 5, 2026):
   <td align="center">CVPR</td>
   <td align="center">2026</td>
   <td align="center">Degradation Modeling-based</td>
+</tr>
+
+<tr>
+  <td align="left">
+    <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yan_eRetinexGS_Retinex_Modeling_for_Low-Light_Scene_Enhancement_via_Event_Streams_CVPR_2026_paper.pdf">
+      eRetinexGS: Retinex Modeling for Low-Light Scene Enhancement via Event Streams and 3D Gaussian Splatting
+    </a>
+  </td>
+  <td align="center">CVPR</td>
+  <td align="center">2026</td>
+  <td align="center">Retinex-based</td>
 </tr>
 
 </tbody>
