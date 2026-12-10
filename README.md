@@ -94,7 +94,7 @@ You can find the preprint of our survey here:
 
 ## 📄 Paper List
 
-We maintain this collection through ongoing literature searches, including GPT-assisted discovery of candidate papers. The tables group methods by their principal restoration task and the observation conditions evaluated in each paper.
+We maintain this collection through ongoing literature searches, including GPT-assisted discovery of candidate papers. The tables group methods by their principal restoration task and the observation conditions evaluated in each paper. The scene representation column lists the families used directly in restoration. Here, NeRF refers to the family of volumetric radiance fields that model density and view-dependent color and render them along camera rays. It includes neural and explicit voxel implementations, such as ExBluRF. DeepDeblurRF evaluates separate Plenoxels and 3DGS variants and appears once with both labels.
 
 [Super-Resolution](#41-super-resolution) | [Deblurring](#42-deblurring) | [Adverse Weather](#43-adverse-weather) | [Low-Light Enhancement](#44-low-light-enhancement) | [Restoration](#45-restoration)
 
@@ -108,7 +108,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
 <tr><td><a href="https://doi.org/10.1145/3503161.3547808">NeRF-SR: High-Quality Neural Radiance Fields using Supersampling</a></td><td>ACM MM</td><td>2022</td><td>NeRF</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2212.04666">Neural Volume Super-Resolution</a></td><td>arXiv</td><td>2022</td><td>Feature-plane radiance field</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2212.04666">Neural Volume Super-Resolution</a></td><td>arXiv</td><td>2022</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Yoon_Cross-Guided_Optimization_of_Radiance_Fields_With_Multi-View_Image_Super-Resolution_for_CVPR_2023_paper.html">Cross-Guided Optimization of Radiance Fields With Multi-View Image Super-Resolution for High-Resolution Novel View Synthesis</a></td><td>CVPR</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Huang_RefSR-NeRF_Towards_High_Fidelity_and_Super_Resolution_View_Synthesis_CVPR_2023_paper.html">RefSR-NeRF: Towards High Fidelity and Super Resolution View Synthesis</a></td><td>CVPR</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Lee_DiSR-NeRF_Diffusion-Guided_View-Consistent_Super-Resolution_NeRF_CVPR_2024_paper.html">DiSR-NeRF: Diffusion-Guided View-Consistent Super-Resolution NeRF</a></td><td>CVPR</td><td>2024</td><td>NeRF</td></tr>
@@ -147,24 +147,24 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://arxiv.org/abs/2403.11831">BAD-Gaussians: Bundle Adjusted Deblur Gaussian Splatting</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04596.pdf">BeNeRF: Neural Radiance Fields from a Single Blurry Image and Event Stream</a></td><td>ECCV</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2404.11358">DeblurGS: Gaussian Splatting for Camera Motion Blur</a></td><td>arXiv</td><td>2024</td><td>3DGS</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Sun_DyBluRF_Dynamic_Neural_Radiance_Fields_from_Blurry_Monocular_Video_CVPR_2024_paper.html">DyBluRF: Dynamic Neural Radiance Fields from Blurry Monocular Video</a></td><td>CVPR</td><td>2024</td><td>Radiance field</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Sun_DyBluRF_Dynamic_Neural_Radiance_Fields_from_Blurry_Monocular_Video_CVPR_2024_paper.html">DyBluRF: Dynamic Neural Radiance Fields from Blurry Monocular Video</a></td><td>CVPR</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2407.13520">EaDeblur-GS: Event assisted 3D Deblur Reconstruction with Gaussian Splatting</a></td><td>arXiv</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://github.com/SpectacularAI/3dgs-deblur">Gaussian Splatting on the Move: Blur and Rolling Shutter Compensation for Natural Camera Motion</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2024/html/Cannici_Mitigating_Motion_Blur_in_Neural_Radiance_Fields_with_Events_and_CVPR_2024_paper.html">Mitigating Motion Blur in Neural Radiance Fields with Events and Frames</a></td><td>CVPR</td><td>2024</td><td>NeRF</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Lu_BARD-GS_Blur-Aware_Reconstruction_of_Dynamic_Scenes_via_Gaussian_Splatting_CVPR_2025_paper.html">BARD-GS: Blur-Aware Reconstruction of Dynamic Scenes via Gaussian Splatting</a></td><td>CVPR</td><td>2025</td><td>Gaussian scene</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Lu_BARD-GS_Blur-Aware_Reconstruction_of_Dynamic_Scenes_via_Gaussian_Splatting_CVPR_2025_paper.html">BARD-GS: Blur-Aware Reconstruction of Dynamic Scenes via Gaussian Splatting</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://doi.org/10.1145/3746027.3755449">BSGS: Bi-stage 3D Gaussian Splatting for Camera Motion Deblurring</a></td><td>ACM MM</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Lee_CoMoGaussian_Continuous_Motion-Aware_Gaussian_Splatting_from_Motion-Blurred_Images_ICCV_2025_paper.pdf">CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images</a> (<a href="https://arxiv.org/abs/2407.03923">CRiM-GS preprint</a>)</td><td>ICCV</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Lee_DiET-GS_Diffusion_Prior_and_Event_Stream-Assisted_Motion_Deblurring_3D_Gaussian_CVPR_2025_paper.html">DiET-GS: Diffusion Prior and Event Stream-Assisted Motion Deblurring 3D Gaussian Splatting</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Kumar_DynaMoDe-NeRF_Motion-aware_Deblurring_Neural_Radiance_Field_for_Dynamic_Scenes_CVPR_2025_paper.pdf">DynaMoDe-NeRF: Motion-aware Deblurring Neural Radiance Field for Dynamic Scenes</a></td><td>CVPR</td><td>2025</td><td>HexPlane</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Kumar_DynaMoDe-NeRF_Motion-aware_Deblurring_Neural_Radiance_Field_for_Dynamic_Scenes_CVPR_2025_paper.pdf">DynaMoDe-NeRF: Motion-aware Deblurring Neural Radiance Field for Dynamic Scenes</a></td><td>CVPR</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_EvaGaussians_Event_Stream_Assisted_Gaussian_Splatting_from_Blurry_Images_ICCV_2025_paper.pdf">EvaGaussians: Event Stream Assisted Gaussian Splatting from Blurry Images</a></td><td>ICCV</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.nature.com/articles/s41598-025-88614-z">MBS-NeRF: reconstruction of sharp neural radiance fields from motion-blurred sparse images</a></td><td>Scientific Reports</td><td>2025</td><td>NeRF</td></tr>
-<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/11017407">MoBluRF: Motion Deblurring Neural Radiance Fields for Blurry Monocular Video</a></td><td>TPAMI</td><td>2025</td><td>Radiance field</td></tr>
+<tr><td><a href="https://ieeexplore.ieee.org/abstract/document/11017407">MoBluRF: Motion Deblurring Neural Radiance Fields for Blurry Monocular Video</a></td><td>TPAMI</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://pure.kaist.ac.kr/en/publications/splat-based-3d-scene-reconstruction-with-extreme-motion-blur/">Splat-based 3D Scene Reconstruction with Extreme Motion-blur</a></td><td>ICCV</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2608.10345">CasDeblurGS: Cascaded 2D-to-3D Multi-View Consistency for 3D Gaussian Splatting from Two Blurry Images</a></td><td>ECCV Workshops</td><td>2026</td><td>3DGS</td></tr>
-<tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009">Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Video</a></td><td>AAAI</td><td>2026</td><td>Gaussian scene</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Liao_MSCD-GS_Motion-Separated_Cooperative_Deblurring_Dynamic_Reconstruction_via_Gaussian_Splatting_CVPR_2026_paper.pdf">MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic Reconstruction via Gaussian Splatting</a></td><td>CVPR</td><td>2026</td><td>Dynamic GS</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2504.15122">MoBGS: Motion Deblurring Dynamic 3D Gaussian Splatting for Blurry Monocular Video</a></td><td>AAAI</td><td>2026</td><td>Gaussian scene</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2411.16758">Motion-Aware Animatable Gaussian Avatars Deblurring</a></td><td>CVPR</td><td>2026</td><td>Gaussian avatar</td></tr>
+<tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/download/38047/42009">Deblur4DGS: 4D Gaussian Splatting from Blurry Monocular Video</a></td><td>AAAI</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Liao_MSCD-GS_Motion-Separated_Cooperative_Deblurring_Dynamic_Reconstruction_via_Gaussian_Splatting_CVPR_2026_paper.pdf">MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic Reconstruction via Gaussian Splatting</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2504.15122">MoBGS: Motion Deblurring Dynamic 3D Gaussian Splatting for Blurry Monocular Video</a></td><td>AAAI</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2411.16758">Motion-Aware Animatable Gaussian Avatars Deblurring</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
@@ -174,7 +174,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
 <tr><td><a href="https://arxiv.org/abs/2208.00945">DoF-NeRF: Depth-of-Field Meets Neural Radiance Fields</a></td><td>ACM MM</td><td>2022</td><td>NeRF</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2407.05586">Dynamic Neural Radiance Field From Defocused Monocular Video</a></td><td>ECCV</td><td>2024</td><td>Dynamic NeRF</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2407.05586">Dynamic Neural Radiance Field From Defocused Monocular Video</a></td><td>ECCV</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://link.springer.com/article/10.1007/s00371-024-03507-y">NeRF-FF: a plug-in method to mitigate defocus blur for runtime optimized neural radiance fields</a></td><td>The Visual Computer (online)</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://doi.org/10.1109/WACV57701.2024.00367">Sharp-NeRF: Grid-based Fast Deblurring Neural Radiance Fields Using Sharpness Prior</a></td><td>WACV</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Lee_CoCoGaussian_Leveraging_Circle_of_Confusion_for_Gaussian_Splatting_from_Defocused_CVPR_2025_paper.html">CoCoGaussian: Leveraging Circle of Confusion for Gaussian Splatting from Defocused Images</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
@@ -192,11 +192,11 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tbody>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Ma_Deblur-NeRF_Neural_Radiance_Fields_From_Blurry_Images_CVPR_2022_paper.html">Deblur-NeRF: Neural Radiance Fields From Blurry Images</a></td><td>CVPR</td><td>2022</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Lee_DP-NeRF_Deblurred_Neural_Radiance_Field_With_Physical_Scene_Priors_CVPR_2023_paper.html">DP-NeRF: Deblurred Neural Radiance Field With Physical Scene Priors</a></td><td>CVPR</td><td>2023</td><td>NeRF</td></tr>
-<tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/download/25295/25067">PDRF: Progressively Deblurring Radiance Field for Fast Scene Reconstruction from Blurry Images</a></td><td>AAAI</td><td>2023</td><td>Voxel field</td></tr>
+<tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/download/25295/25067">PDRF: Progressively Deblurring Radiance Field for Fast Scene Reconstruction from Blurry Images</a></td><td>AAAI</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://link.springer.com/chapter/10.1007/978-3-031-72989-8_17">BAGS: Blur Agnostic Gaussian Splatting Through Multi-scale Kernel Modeling</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07539.pdf">Deblurring 3D Gaussian Splatting</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2510.10691">Dynamic Gaussian Splatting from Defocused and Motion-blurred Monocular Videos</a></td><td>NeurIPS</td><td>2025</td><td>Dynamic GS</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Choi_Exploiting_Deblurring_Networks_for_Radiance_Fields_CVPR_2025_paper.html">Exploiting Deblurring Networks for Radiance Fields</a></td><td>CVPR</td><td>2025</td><td>Plenoxels / 3DGS</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2510.10691">Dynamic Gaussian Splatting from Defocused and Motion-blurred Monocular Videos</a></td><td>NeurIPS</td><td>2025</td><td>3DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Choi_Exploiting_Deblurring_Networks_for_Radiance_Fields_CVPR_2025_paper.html">Exploiting Deblurring Networks for Radiance Fields</a></td><td>CVPR</td><td>2025</td><td>NeRF / 3DGS</td></tr>
 <tr><td><a href="https://doi.org/10.1016/j.visinf.2025.100270">Unified 3D Gaussian splatting for motion and defocus blur reconstruction</a></td><td>Visual Informatics</td><td>2025</td><td>3DGS</td></tr>
 </tbody>
 </table>
@@ -251,12 +251,12 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://doi.org/10.1145/3746027.3755375">LL-Gaussian: Low-Light Scene Reconstruction and Enhancement via Gaussian Splatting for Novel View Synthesis</a></td><td>ACM MM</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://ieeexplore.ieee.org/document/10888468">LLGS: Illuminating Gaussian Splatting via absorptance Modulation</a></td><td>ICASSP</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2503.18640">LLGS: Unsupervised Gaussian Splatting for Image Enhancement and Reconstruction in Pure Dark Environment</a></td><td>ICRA</td><td>2025</td><td>3DGS</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2511.09818">Lumos3D: A Single-Forward Framework for Low-Light 3D Scene Restoration</a></td><td>arXiv</td><td>2025</td><td>Feed-forward 3DGS</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2507.03976">Robust Low-light Scene Restoration via Illumination Transition</a></td><td>ICCV</td><td>2025</td><td>Radiance field</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2511.09818">Lumos3D: A Single-Forward Framework for Low-Light 3D Scene Restoration</a></td><td>arXiv</td><td>2025</td><td>3DGS</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2507.03976">Robust Low-light Scene Restoration via Illumination Transition</a></td><td>ICCV</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2605.26629">DelowlightSplat: Feed-Forward Gaussian Splatting for Lowlight 3D Scene Reconstruction</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2604.24053">Light &#x27;em Up: Enabling Few-Shot Low-Light 3D Gaussian Splatting with Multi-Scale Explicit Retinex Illumination Decoupling</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231226000317">LowLight-NeRF: A novel framework for high-fidelity neural rendering in challenging low-light</a></td><td>Neurocomputing</td><td>2026</td><td>NeRF</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_L2DGS_Low-Light_Dynamic_Gaussian_Splatting_CVPR_2026_paper.html">L²DGS: Low-Light Dynamic Gaussian Splatting</a></td><td>CVPR</td><td>2026</td><td>4DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_L2DGS_Low-Light_Dynamic_Gaussian_Splatting_CVPR_2026_paper.html">L²DGS: Low-Light Dynamic Gaussian Splatting</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202501258">NIRGB‐GS: Near‐Infrared Assisted Low‐Light Scene Reconstruction and Enhancement via Gaussian Splatting</a></td><td>Advanced Intelligent Systems</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2609.12682">NOVA-GS: Noise-Aware View-Consistent Gaussian Splatting for Low-Light Novel View Synthesis</a></td><td>CVPR Workshops (3D4S)</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2611.13280">RetinexGS: Retinex-Inspired Gaussian Splatting for Low-Light RAW Reconstruction</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
@@ -295,7 +295,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
 <tr><td><a href="https://arxiv.org/abs/2304.07743">SeaThru-NeRF: Neural Radiance Fields in Scattering Media</a></td><td>CVPR</td><td>2023</td><td>NeRF</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2411.16172">U2NeRF: Unsupervised Underwater Image Restoration and Neural Radiance Fields</a></td><td>ICLR Tiny Papers</td><td>2024</td><td>Generalizable NeRF</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2411.16172">U2NeRF: Unsupervised Underwater Image Restoration and Neural Radiance Fields</a></td><td>ICLR Tiny Papers</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://ieeexplore.ieee.org/document/11128502">SeaSplat: Representing Underwater Scenes with 3D Gaussian Splatting and a Physically Grounded Image Formation Model</a></td><td>ICRA</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Wang_UW-GS_Distractor-Aware_3D_Gaussian_Splatting_for_Enhanced_Underwater_Scene_Reconstruction_WACV_2025_paper.pdf">UW-GS: Distractor-Aware 3D Gaussian Splatting for Enhanced Underwater Scene Reconstruction</a></td><td>WACV</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://water-splatting.github.io/">WaterSplatting: Fast Underwater 3D Scene Reconstruction Using Gaussian Splatting</a></td><td>3DV</td><td>2025</td><td>3DGS</td></tr>
@@ -309,7 +309,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
 <tr><td><a href="https://www.mdpi.com/1424-8220/26/2/651">Denoise-GS: Self-Supervised Denoising for Sparse-View 3D Gaussian Splatting</a></td><td>Sensors</td><td>2026</td><td>3DGS</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2603.09291">DenoiseSplat: Feed-Forward Gaussian Splatting for Noisy 3D Scene Reconstruction</a></td><td>arXiv</td><td>2026</td><td>Feed-forward 3DGS</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2603.09291">DenoiseSplat: Feed-Forward Gaussian Splatting for Noisy 3D Scene Reconstruction</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
@@ -318,13 +318,13 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <table>
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
-<tr><td><a href="https://link.springer.com/chapter/10.1007/978-3-031-72855-6_10">RaFE: Generative Radiance Fields Restoration</a></td><td>ECCV</td><td>2024</td><td>Tri-plane field</td></tr>
+<tr><td><a href="https://link.springer.com/chapter/10.1007/978-3-031-72855-6_10">RaFE: Generative Radiance Fields Restoration</a></td><td>ECCV</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2401.03257">RustNeRF: Robust Neural Radiance Field with Low-Quality Images</a></td><td>arXiv</td><td>2024</td><td>NeRF</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2411.11691">Towards Degradation-Robust Reconstruction in Generalizable NeRF</a></td><td>arXiv</td><td>2024</td><td>Generalizable NeRF</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2411.11691">Towards Degradation-Robust Reconstruction in Generalizable NeRF</a></td><td>arXiv</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2510.22161">I2-NeRF: Learning Neural Radiance Fields Under Physically-Grounded Media Interactions</a></td><td>NeurIPS</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://doi.org/10.1109/CVPR52734.2025.01044">RestorGS: Depth-aware Gaussian Splatting for Efficient 3D Scene Restoration</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320325009653">GC-GS: Gradient control Gaussian splatting with various image degradation</a></td><td>Pattern Recognition</td><td>2026</td><td>3DGS</td></tr>
-<tr><td><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/5cfdd20216dc20e50379a00a83608b0b-Abstract-Conference.html">ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via Self-guided Residual Diffusion</a></td><td>ICLR</td><td>2026</td><td>Feed-forward 3DGS</td></tr>
+<tr><td><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/5cfdd20216dc20e50379a00a83608b0b-Abstract-Conference.html">ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via Self-guided Residual Diffusion</a></td><td>ICLR</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2601.15475">Seeing through Light and Darkness: Sensor-Physics Grounded Deblurring HDR NeRF from Single-Exposure Images and Events</a></td><td>CVPR</td><td>2026</td><td>NeRF</td></tr>
 <tr><td><a href="https://www.sciencedirect.com/science/article/pii/S0925231226022356">Uncertainty-guided neural radiance fields against diverse degradation factors</a></td><td>Neurocomputing</td><td>2026</td><td>NeRF</td></tr>
 </tbody>
