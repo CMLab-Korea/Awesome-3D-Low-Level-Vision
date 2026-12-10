@@ -8,7 +8,7 @@ SVG = {"s": "http://www.w3.org/2000/svg"}
 
 def table(title):
     return f"""<table>
-<tr><th>Title</th><th>Publication</th><th>Date</th><th>Tags</th></tr>
+<tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr>
 <tr><td><a href="example">{title}</a></td><td>CVPR</td><td>2026</td><td>-</td></tr>
 </table>
 """
@@ -22,8 +22,6 @@ class TaxonomyTest(unittest.TestCase):
     def test_reads_only_allowed_paper_tables(self):
         readme = (
             fixture()
-            + "### 4.5.2. Detail Enhancement\n" + table("Detail paper")
-            + "### 4.5.3. Texture Enhancement\n" + table("Texture paper")
             + "## 5. Experimental Setup\n" + table("Evaluation paper")
         )
         blocks = read_papers(readme)
@@ -36,8 +34,7 @@ class TaxonomyTest(unittest.TestCase):
         self.assertGreater(len(root.findall("s:g[@class='edges']/s:path", SVG)), len(CATEGORIES))
         for label in CATEGORIES.values():
             self.assertIn(label + " paper — CVPR 2026", paper_titles)
-        for title in ("Detail paper", "Texture paper", "Evaluation paper"):
-            self.assertNotIn(title, svg)
+        self.assertNotIn("Evaluation paper", svg)
 
     def test_uses_subcategory_and_keeps_escaped_title(self):
         readme = "### 4.2.1. Motion Deblurring\n" + table("Light &amp; Motion") + fixture()

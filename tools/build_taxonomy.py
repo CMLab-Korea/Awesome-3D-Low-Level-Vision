@@ -12,12 +12,12 @@ OUTPUT = ROOT / "imgs" / "paper_taxonomy.svg"
 CATEGORIES = {
     "4.1": "Super-Resolution",
     "4.2": "Deblurring",
-    "4.3": "Weather Degradation Removal",
-    "4.4": "Restoration",
-    "4.5.1": "Low-light Enhancement",
+    "4.3": "Adverse Weather",
+    "4.4": "Low-Light Enhancement",
+    "4.5": "Restoration",
 }
 HEADING = re.compile(r"^#{1,6}[ \t]+(\d+(?:\.\d+)*)\.?[ \t]*(.*?)[ \t]*$", re.MULTILINE)
-PAPER_COLUMNS = ("Title", "Publication", "Date", "Tags")
+PAPER_COLUMNS = ("Title", "Publication", "Year", "Scene representation")
 
 
 class TableRows(HTMLParser):
@@ -85,7 +85,7 @@ def read_papers(readme):
             papers.append(Paper(*row[:3]))
         if papers:
             subgroup = label if number != category else ""
-            blocks[category].append((subgroup.replace("Pysics-based", "Physics-based"), papers))
+            blocks[category].append((subgroup, papers))
     if missing := [CATEGORIES[key] for key, groups in blocks.items() if not groups]:
         raise ValueError("No paper rows found for: " + ", ".join(missing))
     return blocks
@@ -189,8 +189,7 @@ def render(blocks):
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
         f'width="{width}" height="{height}" role="img" aria-labelledby="title description">',
         '<title id="title">3D Low-Level Vision Paper Taxonomy</title>',
-        f'<desc id="description">Branching taxonomy of {count} entries in five research areas. '
-        'Detail Enhancement and Texture Enhancement are excluded.</desc>',
+        f'<desc id="description">{count} papers grouped by restoration task and observation conditions.</desc>',
         '<style>text{font-family:system-ui,-apple-system,sans-serif;text-anchor:middle;fill:#162334}'
         '.edges{fill:none;stroke:#738397;stroke-width:1.35}'
         '.root rect{fill:#dff1ff;stroke:#3189c3;stroke-width:1.6}'
