@@ -269,7 +269,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <table>
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
-<tr><td><a href="https://arxiv.org/abs/2411.06757">LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes</a></td><td>NeurIPS</td><td>2024</td><td>NeRF</td></tr>
+<tr><td><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/c69465280855cfe25d566e359da140c1-Abstract-Conference.html">LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes</a></td><td>NeurIPS</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2603.08133">Fast Low-light Enhancement and Deblurring for 3D Dark Scenes</a></td><td>ICASSP</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
 </table>
