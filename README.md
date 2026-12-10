@@ -94,7 +94,7 @@ You can find the preprint of our survey here:
 
 ## 📄 Paper List
 
-We maintain this collection through ongoing literature searches, including GPT-assisted discovery of candidate papers. The tables group methods by their principal restoration task and the observation conditions evaluated in each paper. The scene representation column identifies the NeRF or 3DGS family used directly in restoration. NeRF includes neural fields implemented with feature grids or planes. DeepDeblurRF is listed under 3DGS for its Gaussian variant. The paper also evaluates a Plenoxels variant. ExBluRF uses an explicit voxel field and is labeled separately.
+We maintain this collection through ongoing literature searches, including GPT-assisted discovery of candidate papers. The tables group methods by their principal restoration task and the observation conditions evaluated in each paper. The scene representation column lists the families used directly in restoration. Here, NeRF refers to the family of volumetric radiance fields that model density and view-dependent color and render them along camera rays. It includes neural and explicit voxel implementations, such as ExBluRF. DeepDeblurRF evaluates separate Plenoxels and 3DGS variants and appears once with both labels.
 
 [Super-Resolution](#41-super-resolution) | [Deblurring](#42-deblurring) | [Adverse Weather](#43-adverse-weather) | [Low-Light Enhancement](#44-low-light-enhancement) | [Restoration](#45-restoration)
 
@@ -143,7 +143,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Wang_BAD-NeRF_Bundle_Adjusted_Deblur_Neural_Radiance_Fields_CVPR_2023_paper.html">BAD-NeRF: Bundle Adjusted Deblur Neural Radiance Fields</a></td><td>CVPR</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://ieeexplore.ieee.org/abstract/document/10028738">E-NeRF: Neural Radiance Fields from a Moving Event Camera</a></td><td>RA-L</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/ICCV2023/html/Qi_E2NeRF_Event_Enhanced_Neural_Radiance_Fields_from_Blurry_Images_ICCV_2023_paper.html">E2NeRF: Event Enhanced Neural Radiance Fields from Blurry Images</a></td><td>ICCV</td><td>2023</td><td>NeRF</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/ICCV2023/html/Lee_ExBluRF_Efficient_Radiance_Fields_for_Extreme_Motion_Blurred_Images_ICCV_2023_paper.html">ExBluRF: Efficient Radiance Fields for Extreme Motion Blurred Images</a></td><td>ICCV</td><td>2023</td><td>Explicit voxel field</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/ICCV2023/html/Lee_ExBluRF_Efficient_Radiance_Fields_for_Extreme_Motion_Blurred_Images_ICCV_2023_paper.html">ExBluRF: Efficient Radiance Fields for Extreme Motion Blurred Images</a></td><td>ICCV</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2403.11831">BAD-Gaussians: Bundle Adjusted Deblur Gaussian Splatting</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04596.pdf">BeNeRF: Neural Radiance Fields from a Single Blurry Image and Event Stream</a></td><td>ECCV</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2404.11358">DeblurGS: Gaussian Splatting for Camera Motion Blur</a></td><td>arXiv</td><td>2024</td><td>3DGS</td></tr>
@@ -196,7 +196,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://link.springer.com/chapter/10.1007/978-3-031-72989-8_17">BAGS: Blur Agnostic Gaussian Splatting Through Multi-scale Kernel Modeling</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07539.pdf">Deblurring 3D Gaussian Splatting</a></td><td>ECCV</td><td>2024</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2510.10691">Dynamic Gaussian Splatting from Defocused and Motion-blurred Monocular Videos</a></td><td>NeurIPS</td><td>2025</td><td>3DGS</td></tr>
-<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Choi_Exploiting_Deblurring_Networks_for_Radiance_Fields_CVPR_2025_paper.html">Exploiting Deblurring Networks for Radiance Fields</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Choi_Exploiting_Deblurring_Networks_for_Radiance_Fields_CVPR_2025_paper.html">Exploiting Deblurring Networks for Radiance Fields</a></td><td>CVPR</td><td>2025</td><td>NeRF / 3DGS</td></tr>
 <tr><td><a href="https://doi.org/10.1016/j.visinf.2025.100270">Unified 3D Gaussian splatting for motion and defocus blur reconstruction</a></td><td>Visual Informatics</td><td>2025</td><td>3DGS</td></tr>
 </tbody>
 </table>
