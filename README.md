@@ -261,6 +261,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://arxiv.org/abs/2609.12682">NOVA-GS: Noise-Aware View-Consistent Gaussian Splatting for Low-Light Novel View Synthesis</a></td><td>CVPR Workshops (3D4S)</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2611.13280">RetinexGS: Retinex-Inspired Gaussian Splatting for Low-Light RAW Reconstruction</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yan_eRetinexGS_Retinex_Modeling_for_Low-Light_Scene_Enhancement_via_Event_Streams_CVPR_2026_paper.pdf">eRetinexGS: Retinex Modeling for Low-Light Scene Enhancement via Event Streams and 3D Gaussian Splatting</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/aca97732e30bcf1303bc22ac3924fd16-Abstract-Conference.html">From Chaos to Clarity: 3DGS in the Dark</a></td><td>NeurIPS</td><td>2024</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
