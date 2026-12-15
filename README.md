@@ -285,6 +285,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Cui_Luminance-GS_Adapting_3D_Gaussian_Splatting_to_Challenging_Lighting_Conditions_with_CVPR_2025_paper.pdf">Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/view/32963">Physical-aware Neural Radiance Fields for Efficient Exposure Correction</a></td><td>AAAI</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://www.sciencedirect.com/science/article/pii/S095070512600657X">ExposureGS: Illumination-aware Gaussian splatting for sparse-view 3D exposure correction</a></td><td>Knowledge-Based Systems</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zeng_Physically_Inspired_Gaussian_Splatting_for_HDR_Novel_View_Synthesis_CVPR_2026_paper.pdf">Physically Inspired Gaussian Splatting for HDR Novel View Synthesis</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
