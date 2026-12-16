@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3114 1095" width="3114" height="1095" role="img" aria-labelledby="title description">
 <title id="title">3D Low-Level Vision Paper Taxonomy</title>
-<desc id="description">124 papers grouped by restoration task and observation conditions.</desc>
+<desc id="description">127 papers grouped by restoration task and observation conditions.</desc>
 <style>text{font-family:system-ui,-apple-system,sans-serif;text-anchor:middle;fill:#162334}.edges{fill:none;stroke:#738397;stroke-width:1.35}.root rect{fill:#dff1ff;stroke:#3189c3;stroke-width:1.6}.root text{font-weight:700;font-size:14px}.category rect{fill:#fff1c9;stroke:#d99524;stroke-width:1.5}.category text{font-weight:700;font-size:15px}.group rect{fill:#f2e8f9;stroke:#a06fbd;stroke-width:1.3}.group text{font-weight:600;font-size:13px}.paper rect{fill:#e8f4e8;stroke:#72a780;stroke-width:1.15}.paper text{font-size:12px}</style>
 <rect width="3114" height="1095" fill="#ffffff"/>
 <g class="edges">
@@ -133,7 +133,7 @@
 <path d="M 1909 863.5 H 1921"/>
 <path d="M 1909 948.5 H 1921"/>
 <path d="M 1990 273 C 1990 290, 2075 290, 2075 307"/>
-<path d="M 2075 307 V 863.5"/>
+<path d="M 2075 307 V 948.5"/>
 <path d="M 2075 353.5 H 2087"/>
 <path d="M 2075 438.5 H 2087"/>
 <path d="M 2075 523.5 H 2087"/>
@@ -141,6 +141,7 @@
 <path d="M 2075 693.5 H 2087"/>
 <path d="M 2075 778.5 H 2087"/>
 <path d="M 2075 863.5 H 2087"/>
+<path d="M 2075 948.5 H 2087"/>
 <path d="M 2156 169 C 2156 188, 2322 188, 2322 207"/>
 <path d="M 2322 273 C 2322 290, 2241 290, 2241 307"/>
 <path d="M 2241 307 V 438.5"/>
@@ -148,12 +149,14 @@
 <path d="M 2241 438.5 H 2253"/>
 <path d="M 2156 169 C 2156 188, 2488 188, 2488 207"/>
 <path d="M 2488 273 C 2488 290, 2407 290, 2407 307"/>
-<path d="M 2407 307 V 693.5"/>
+<path d="M 2407 307 V 863.5"/>
 <path d="M 2407 353.5 H 2419"/>
 <path d="M 2407 438.5 H 2419"/>
 <path d="M 2407 523.5 H 2419"/>
 <path d="M 2407 608.5 H 2419"/>
 <path d="M 2407 693.5 H 2419"/>
+<path d="M 2407 778.5 H 2419"/>
+<path d="M 2407 863.5 H 2419"/>
 <path d="M 1557 72 C 1557 91.5, 2838 91.5, 2838 111"/>
 <path d="M 2838 169 C 2838 188, 2672 188, 2672 207"/>
 <path d="M 2672 273 C 2672 290, 2591 290, 2591 307"/>
@@ -185,7 +188,7 @@
 <g class="root">
 <rect x="1420" y="22" width="274" height="50" rx="3"/>
 <text x="1557" y="43.5">3D Low-Level Vision Paper Taxonomy</text>
-<text x="1557" y="59.5">124 paper entries</text>
+<text x="1557" y="59.5">127 paper entries</text>
 </g>
 <g class="category">
 <rect x="175" y="111" width="202" height="58" rx="3"/>
@@ -720,7 +723,7 @@
 <g class="group">
 <rect x="1913" y="207" width="154" height="66" rx="3"/>
 <text x="1990" y="236.5">Low-light observations</text>
-<text x="1990" y="252.5">23 papers</text>
+<text x="1990" y="252.5">24 papers</text>
 </g>
 <g class="paper">
 <title>NeRF in the Dark: High Dynamic Range View Synthesis From Noisy Raw Images — CVPR 2022</title>
@@ -870,6 +873,12 @@
 <text x="2159" y="860">eRetinexGS</text>
 <text x="2159" y="876">CVPR 2026</text>
 </g>
+<g class="paper">
+<title>From Chaos to Clarity: 3DGS in the Dark — NeurIPS 2024</title>
+<rect x="2087" y="914" width="144" height="69" rx="3"/>
+<text x="2159" y="945">From Chaos to Clarity</text>
+<text x="2159" y="961">NeurIPS 2024</text>
+</g>
 <g class="group">
 <rect x="2245" y="207" width="154" height="66" rx="3"/>
 <text x="2322" y="228.5">Low light with camera</text>
@@ -893,7 +902,7 @@
 <rect x="2411" y="207" width="154" height="66" rx="3"/>
 <text x="2488" y="228.5">Underexposure and</text>
 <text x="2488" y="244.5">overexposure</text>
-<text x="2488" y="260.5">5 papers</text>
+<text x="2488" y="260.5">7 papers</text>
 </g>
 <g class="paper">
 <title>Aleth-NeRF: Illumination Adaptive NeRF with Concealing Field Assumption — AAAI 2024</title>
@@ -926,6 +935,19 @@
 <text x="2491" y="682">ExposureGS</text>
 <text x="2491" y="698">Knowledge-Based Systems</text>
 <text x="2491" y="714">2026</text>
+</g>
+<g class="paper">
+<title>Physically Inspired Gaussian Splatting for HDR Novel View Synthesis — CVPR 2026</title>
+<rect x="2419" y="744" width="144" height="69" rx="3"/>
+<text x="2491" y="767">Physically Inspired</text>
+<text x="2491" y="783">Gaussian Splatting…</text>
+<text x="2491" y="799">CVPR 2026</text>
+</g>
+<g class="paper">
+<title>GaussHDR: High Dynamic Range Gaussian Splatting via Learning Unified 3D and 2D Local Tone Mapping — CVPR 2025</title>
+<rect x="2419" y="829" width="144" height="69" rx="3"/>
+<text x="2491" y="860">GaussHDR</text>
+<text x="2491" y="876">CVPR 2025</text>
 </g>
 <g class="category">
 <rect x="2737" y="111" width="202" height="58" rx="3"/>
