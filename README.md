@@ -261,6 +261,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://arxiv.org/abs/2609.12682">NOVA-GS: Noise-Aware View-Consistent Gaussian Splatting for Low-Light Novel View Synthesis</a></td><td>CVPR Workshops (3D4S)</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2611.13280">RetinexGS: Retinex-Inspired Gaussian Splatting for Low-Light RAW Reconstruction</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yan_eRetinexGS_Retinex_Modeling_for_Low-Light_Scene_Enhancement_via_Event_Streams_CVPR_2026_paper.pdf">eRetinexGS: Retinex Modeling for Low-Light Scene Enhancement via Event Streams and 3D Gaussian Splatting</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/aca97732e30bcf1303bc22ac3924fd16-Abstract-Conference.html">From Chaos to Clarity: 3DGS in the Dark</a></td><td>NeurIPS</td><td>2024</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
@@ -269,7 +270,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <table>
 <thead><tr><th>Title</th><th>Publication</th><th>Year</th><th>Scene representation</th></tr></thead>
 <tbody>
-<tr><td><a href="https://arxiv.org/abs/2411.06757">LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes</a></td><td>NeurIPS</td><td>2024</td><td>NeRF</td></tr>
+<tr><td><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/c69465280855cfe25d566e359da140c1-Abstract-Conference.html">LuSh-NeRF: Lighting up and Sharpening NeRFs for Low-light Scenes</a></td><td>NeurIPS</td><td>2024</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2603.08133">Fast Low-light Enhancement and Deblurring for 3D Dark Scenes</a></td><td>ICASSP</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
 </table>
@@ -284,6 +285,8 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Cui_Luminance-GS_Adapting_3D_Gaussian_Splatting_to_Challenging_Lighting_Conditions_with_CVPR_2025_paper.pdf">Luminance-GS: Adapting 3D Gaussian Splatting to Challenging Lighting Conditions with View-Adaptive Curve Adjustment</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/view/32963">Physical-aware Neural Radiance Fields for Efficient Exposure Correction</a></td><td>AAAI</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://www.sciencedirect.com/science/article/pii/S095070512600657X">ExposureGS: Illumination-aware Gaussian splatting for sparse-view 3D exposure correction</a></td><td>Knowledge-Based Systems</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zeng_Physically_Inspired_Gaussian_Splatting_for_HDR_Novel_View_Synthesis_CVPR_2026_paper.pdf">Physically Inspired Gaussian Splatting for HDR Novel View Synthesis</a></td><td>CVPR</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_GaussHDR_High_Dynamic_Range_Gaussian_Splatting_via_Learning_Unified_3D_CVPR_2025_paper.pdf">GaussHDR: High Dynamic Range Gaussian Splatting via Learning Unified 3D and 2D Local Tone Mapping</a></td><td>CVPR</td><td>2025</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
