@@ -182,6 +182,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://onlinelibrary.wiley.com/doi/10.1002/cav.70045">DTGS: Defocus‐Tolerant View Synthesis Using Gaussian Splatting</a></td><td>Computer Animation and Virtual Worlds</td><td>2025</td><td>3DGS</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2504.16636">Dual-Camera All-in-Focus Neural Radiance Fields</a></td><td>TPAMI</td><td>2025</td><td>NeRF</td></tr>
 <tr><td><a href="https://doi.org/10.1016/j.imavis.2025.105876">MVD-NeRF: Multi-View Deblurring Neural Radiance Fields from Defocused Images</a></td><td>Image and Vision Computing</td><td>2026</td><td>NeRF</td></tr>
+<tr><td><a href="https://sa2026.conference-schedule.org/presentation/?id=tcom_133&amp;sess=sess195">Macro3DGS: Sharp 3D Gaussian Splatting of Macro-Scale Subjects from Sparse Focal Slices</a></td><td>SIGGRAPH Asia (Technical Communications)</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
 </table>
 
