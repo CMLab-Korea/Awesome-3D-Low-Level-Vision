@@ -211,7 +211,7 @@ We maintain this collection through ongoing literature searches, including GPT-a
 <tr><td><a href="https://arxiv.org/abs/2304.11448">Dehazing-NeRF: Neural Radiance Fields from Hazy Images</a></td><td>arXiv</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://openaccess.thecvf.com/content/ICCV2023/html/Ramazzina_ScatterNeRF_Seeing_Through_Fog_with_Physically-Based_Inverse_Neural_Rendering_ICCV_2023_paper.html">ScatterNeRF: Seeing Through Fog with Physically-Based Inverse Neural Rendering</a></td><td>ICCV</td><td>2023</td><td>NeRF</td></tr>
 <tr><td><a href="https://ieeexplore.ieee.org/abstract/document/10550844">DehazeNeRF: Multiple Image Haze Removal and 3D Shape Reconstruction using Neural Radiance Fields</a></td><td>3DV</td><td>2024</td><td>NeRF</td></tr>
-<tr><td><a href="https://arxiv.org/abs/2501.03659">DehazeGS: Seeing Through Fog with 3D Gaussian Splatting</a></td><td>AAAI</td><td>2026</td><td>3DGS</td></tr>
+<tr><td><a href="https://ojs.aaai.org/index.php/AAAI/article/download/38205/42167">DehazeGS: Seeing Through Fog with 3D Gaussian Splatting</a></td><td>AAAI</td><td>2026</td><td>3DGS</td></tr>
 <tr><td><a href="https://doi.org/10.1109/TVCG.2026.3718034">DehazePhys-NeRF: Neural Radiance Fields for Dehazing With Physical Priors</a></td><td>TVCG</td><td>2026</td><td>NeRF</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2609.11223">Tri-DehazeGS: Scene–Medium Decoupled Gaussian Splatting with Transmittance-Aware Optimization</a></td><td>arXiv</td><td>2026</td><td>3DGS</td></tr>
 </tbody>
